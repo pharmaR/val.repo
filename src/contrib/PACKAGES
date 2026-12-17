@@ -2924,14 +2924,14 @@ has_examples: 1
 dependencies: 0.119202922022118
 
 Package: actibase
-Version: 0.9.0
+Version: 0.10.0
 Depends: R (>= 4.1.0)
 Suggests: testthat (>= 3.0.0), utils, covr, knitr, rmarkdown, readr
 License: GPL-3
-MD5sum: ae5767f689e4fe5134e09d17d0a72037
+MD5sum: 1567c589d717b9bd0a73db278ee56d2e
 NeedsCompilation: no
 Imports: magrittr, dplyr, lubridate (>= 1.9.0), hms, tidyr, assertthat, vctrs
-DownloadURL: https://github.com/cran/actibase/archive/refs/tags/0.9.0.tar.gz
+DownloadURL: https://github.com/cran/actibase/archive/refs/tags/0.10.0.tar.gz
 has_news: 1
 news_current: 1
 exported_namespace: 0.349593001523139
@@ -2939,15 +2939,15 @@ has_vignettes: 1
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.0809935205183585
+size_codebase: 0.0809061488673139
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.0164450389487765
+downloads_1yr: 0.0203057952177861
 reverse_dependencies: 0.551032098662781
 has_examples: 1
 dependencies: 0.182425523806356
-Published: 2026-11-16 21:20:02 UTC
-bugs_status: NaN
+Published: 2026-12-16 22:30:22 UTC
+bugs_status: 1
 
 Package: actigraph.sleepr
 Version: 0.4.0
@@ -3207,14 +3207,14 @@ has_examples: 0.916666666666667
 dependencies: 0.0474258731775666
 
 Package: actisomni
-Version: 0.5.0
+Version: 0.6.0
 Depends: R (>= 4.1.0)
-Suggests: testthat (>= 3.0.0), utils, covr, knitr, httr, rmarkdown, data.table, reticulate, callr, GGIR, rlang, actimetrics, actiread, rester
+Suggests: testthat (>= 3.0.0), utils, covr, knitr, httr, rmarkdown, data.table, reticulate, callr, GGIR, rlang, actiread, rester
 License: GPL-3
-MD5sum: 22edd13143abdf0d7c0dc8ab73ec95a1
+MD5sum: 4602a1a7676831f299b0611ba73fe0c6
 NeedsCompilation: no
-Imports: actibase (>= 0.8.0), dplyr, lubridate, assertthat, tibble, stats, asleep (>= 0.4.0), sleeper
-DownloadURL: https://github.com/cran/actisomni/archive/refs/tags/0.5.0.tar.gz
+Imports: actibase (>= 0.10.0), dplyr, lubridate, assertthat, tibble, stats, asleep (>= 0.5.0), sleeper
+DownloadURL: https://github.com/cran/actisomni/archive/refs/tags/0.6.0.tar.gz
 has_news: 1
 news_current: 1
 exported_namespace: 0.506313446584661
@@ -3225,12 +3225,12 @@ has_maintainer: 1
 size_codebase: 0.121359223300971
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.00457233109251509
+downloads_1yr: 0.00861185832402533
 reverse_dependencies: 0.246376140522644
 has_examples: 1
 dependencies: 0.119202922022118
-Published: 2026-11-13 09:10:46 UTC
-bugs_status: 1
+Published: 2026-12-17 05:50:16 UTC
+bugs_status: 0.8
 
 Package: activAnalyzer
 Version: 2.1.2
@@ -17104,28 +17104,29 @@ Published: 2026-09-15 11:50:18 UTC
 bugs_status: 0.866666666666667
 
 Package: antitrust
-Version: 0.99.33
-Suggests: MASS, ggplot2, knitr, bookdown, rmarkdown, competitiontoolbox
+Version: 0.99.36
+Suggests: ggplot2, knitr, bookdown, rmarkdown, testthat
 License: CC0
-MD5sum: d49e76a89e32f5318121fe9b8cb0d7fd
+MD5sum: 5679f23868b8c037bbd4fb92e6edc538
 NeedsCompilation: no
-Imports: methods, BB, numDeriv, nleqslv, SQUAREM
-DownloadURL: https://github.com/cran/antitrust/archive/refs/tags/0.99.33.tar.gz
-has_news: 0
-news_current: 0
-exported_namespace: 0.417963554083659
-has_vignettes: 0
+Imports: methods, BB, MASS, numDeriv, nleqslv, SQUAREM
+DownloadURL: https://github.com/cran/antitrust/archive/refs/tags/0.99.36.tar.gz
+has_news: 1
+news_current: 1
+exported_namespace: 0.386057808916704
+has_vignettes: 1
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.0131694468832309
+size_codebase: 0.0104858441104509
 has_source_control: 1
-has_bug_reports_url: 0
-downloads_1yr: 0.0557069921749586
+has_bug_reports_url: 1
+downloads_1yr: 0.0540276350060226
 reverse_dependencies: 0.43732917979627
-has_examples: 0.931818181818182
-dependencies: 0.377540668798145
-Published: 2026-08-26 03:50:02 UTC
+has_examples: 0.941176470588235
+dependencies: 0.268941421369995
+Published: 2026-12-16 19:10:02 UTC
+bugs_status: NaN
 
 Package: antiword
 Version: 1.3.5
@@ -23750,14 +23751,14 @@ has_examples: 1
 dependencies: 0.817574476193644
 
 Package: asleep
-Version: 0.4.0
+Version: 0.5.0
 Depends: R (>= 4.1.0)
-Suggests: tidyr, ggplot2, lubridate, testthat (>= 3.0.0), callr
+Suggests: tidyr, ggplot2, lubridate, testthat (>= 3.0.0), callr, withr
 License: MIT + file LICENSE
-MD5sum: e9e787f5163c232ecb53c5adfaa7bdf2
+MD5sum: 2d4cbea55e03d92a1eee75245c8711e5
 NeedsCompilation: no
 Imports: assertthat, curl, dplyr (>= 1.2.0), methods, readr, reticulate (>= 1.42.0), rlang
-DownloadURL: https://github.com/cran/asleep/archive/refs/tags/0.4.0.tar.gz
+DownloadURL: https://github.com/cran/asleep/archive/refs/tags/0.5.0.tar.gz
 has_news: 1
 news_current: 1
 exported_namespace: 0.594831368414695
@@ -23765,14 +23766,14 @@ has_vignettes: 0
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.164835164835165
+size_codebase: 0.14591439688716
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.00570724043987514
+downloads_1yr: 0.0118251589314535
 reverse_dependencies: 0.350228721939924
 has_examples: 1
 dependencies: 0.182425523806356
-Published: 2026-10-22 02:20:02 UTC
+Published: 2026-12-16 22:40:02 UTC
 bugs_status: 1
 
 Package: aslib
@@ -31335,14 +31336,14 @@ has_examples: 1
 dependencies: 0.182425523806356
 
 Package: balnet
-Version: 0.0.4
+Version: 0.0.5
 Suggests: testthat (>= 3.0.0), knitr, rmarkdown
 License: MIT + file LICENSE
-MD5sum: 20b1c8ec6b1dd4630e71b68f3e37fa81
+MD5sum: 905c06347267b5c9b483eca8aec4d94d
 NeedsCompilation: yes
 Imports: Rcpp, Matrix, methods
 LinkingTo: Rcpp, RcppEigen
-DownloadURL: https://github.com/cran/balnet/archive/refs/tags/0.0.4.tar.gz
+DownloadURL: https://github.com/cran/balnet/archive/refs/tags/0.0.5.tar.gz
 has_news: 0
 news_current: 0
 exported_namespace: 0.693596453153698
@@ -31350,15 +31351,15 @@ has_vignettes: 1
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.117924528301887
+size_codebase: 0.116550116550117
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.010802041704586
+downloads_1yr: 0.0201394015011463
 reverse_dependencies: 0.246376140522644
 has_examples: 1
 dependencies: 0.377540668798145
-Published: 2026-08-23 10:10:23 UTC
-bugs_status: 0.8
+Published: 2026-12-17 05:10:02 UTC
+bugs_status: 0.933333333333333
 
 Package: BaM
 Version: 1.0.3
@@ -35031,14 +35032,14 @@ dependencies: 0.00669285092428473
 bugs_status: NaN
 
 Package: BayesERtools
-Version: 0.2.7
+Version: 0.2.8
 Depends: R (>= 4.1)
 Suggests: testthat (>= 3.0.0), covr, knitr, rmarkdown, rstan, htmltools, digest, ggforce, xgxr, scales, readr, bayestestR, patchwork, projpred, rsample, yardstick
 License: Apache License 2.0
-MD5sum: 418657e39252de6a48ab685232cbcd85
+MD5sum: cda48d8195cda6b9be84b9010a788e06
 NeedsCompilation: no
 Imports: dplyr, tidyr, purrr, ggplot2, gt, cli, rlang, rstanarm, rstanemax (>= 0.1.9), rstantools, loo, ggdist, posterior
-DownloadURL: https://github.com/cran/BayesERtools/archive/refs/tags/0.2.7.tar.gz
+DownloadURL: https://github.com/cran/BayesERtools/archive/refs/tags/0.2.8.tar.gz
 has_news: 1
 news_current: 1
 exported_namespace: 0.373374542849293
@@ -35046,14 +35047,14 @@ has_vignettes: 1
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.0464108910891089
+size_codebase: 0.045773573390296
 has_source_control: 0
 has_bug_reports_url: 0
-downloads_1yr: 0.050524743325189
+downloads_1yr: 0.0465475486737476
 reverse_dependencies: 0.246376140522644
 has_examples: 1
 dependencies: 0.0109869426305932
-Published: 2026-06-30 16:30:13 UTC
+Published: 2026-12-17 04:30:02 UTC
 
 Package: BayesESS
 Version: 0.1.19
@@ -40312,29 +40313,29 @@ has_examples: 1
 dependencies: 0.731058578630005
 
 Package: BDgraph
-Version: 2.75
-Depends: R (>= 2.10)
-Suggests: ssgraph, huge, tmvtnorm, skimr, knitr, rmarkdown
+Version: 2.76
+Depends: R (>= 3.6.0)
+Suggests: ssgraph, huge, Matrix, mvtnorm, knitr, rmarkdown
 License: GPL (>= 2)
-MD5sum: 5a3ca55a1e6d89c7696d4039d985afb0
+MD5sum: e17b67170b149addfc3020ca32c0afd3
 NeedsCompilation: yes
-Imports: igraph, ggplot2, pROC
-DownloadURL: https://github.com/cran/BDgraph/archive/refs/tags/2.75.tar.gz
+Imports: igraph, ggplot2, grid, pROC
+DownloadURL: https://github.com/cran/BDgraph/archive/refs/tags/2.76.tar.gz
 has_news: 1
 news_current: 1
-exported_namespace: 0.345821250061184
+exported_namespace: 0.320821300824607
 has_vignettes: 1
 export_help: 0
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.0432027649769585
+size_codebase: 0.024390243902439
 has_source_control: 0
 has_bug_reports_url: 0
-downloads_1yr: 0.22491835806705
+downloads_1yr: 0.225310650429178
 reverse_dependencies: 0.613750471854878
-has_examples: 1
-dependencies: 0.622459331201855
-Published: 2026-12-08 18:20:19 UTC
+has_examples: 0.980769230769231
+dependencies: 0.5
+Published: 2026-12-16 19:50:21 UTC
 
 Package: BDIB
 Version: 0.1.1
@@ -53636,30 +53637,31 @@ Published: 2026-09-24 14:40:26 UTC
 bugs_status: 0
 
 Package: blvim
-Version: 0.1.1
-Depends: R (>= 3.5)
-Suggests: callr, covr, dplyr, ggplot2, ggrepel, knitr, pkgload, rmarkdown, sf, sloop, testthat (>= 3.0.0), vctrs, vdiffr, withr
+Version: 0.2.0
+Depends: R (>= 4.1.0)
+Suggests: callr, covr, dplyr, future, future.apply, ggplot2, ggrepel, knitr, parallelly, pkgload, progressr, RhpcBLASctl, rmarkdown, rnaturalearth, rnaturalearthdata, scales (>= 1.3.0), sf, sloop, testthat (>= 3.0.0), vctrs, vdiffr, withr
 License: GPL (>= 3)
-MD5sum: f163c2b5328a15e7cf60f98a49949a0d
+MD5sum: 35c3d3124b94d0c56baf6d199b9538f1
 NeedsCompilation: yes
-Imports: cli, collapse, Rcpp, rlang, stats
+Imports: cli, collapse, grid, lifecycle, parallel, Rcpp, rlang, stats, tidyselect (>= 1.2.0)
 LinkingTo: Rcpp, RcppArmadillo
-DownloadURL: https://github.com/cran/blvim/archive/refs/tags/0.1.1.tar.gz
+DownloadURL: https://github.com/cran/blvim/archive/refs/tags/0.2.0.tar.gz
 has_news: 1
 news_current: 1
-exported_namespace: 0.408496277612912
+exported_namespace: 0.277290787306478
 has_vignettes: 1
-export_help: 0.857142857142857
+export_help: 0.884615384615385
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.0475285171102662
+size_codebase: 0.0151791135397693
 has_source_control: 0
 has_bug_reports_url: 1
-downloads_1yr: 0
+downloads_1yr: 0.018697091418179
 reverse_dependencies: 0.246376140522644
 has_examples: 1
-dependencies: 0.182425523806356
-bugs_status: 0.931034482758621
+dependencies: 0.0293122307513564
+Published: 2026-12-16 13:20:09 UTC
+bugs_status: 1
 
 Package: BlythStillCasellaCI
 Version: 1.1.0
@@ -58914,28 +58916,29 @@ dependencies: 0.0179862099620915
 Published: 2026-06-09 02:30:09 UTC
 
 Package: BrazilCrime
-Version: 0.3.0
+Version: 0.4.0
 Depends: R (>= 4.1.0)
-Suggests: knitr, rmarkdown, bookdown, kableExtra, tidyr, stringr, ggcorrplot, formatR, lubridate, testthat (>= 3.0.0)
+Suggests: bookdown, formatR, ggcorrplot, kableExtra, knitr, lubridate, rmarkdown, stringr, testthat (>= 3.0.0), tidyr
 License: MIT + file LICENSE
-MD5sum: cb7c669be2743ae4cb3907a5e9f01d44
+MD5sum: 6ac23ae8fbc0bd031200c776fe61f6e8
 NeedsCompilation: no
-Imports: dplyr, forecast, ggplot2
-DownloadURL: https://github.com/cran/BrazilCrime/archive/refs/tags/0.3.0.tar.gz
-has_news: 0
-news_current: 0
-exported_namespace: 0.710218732760062
+Imports: dplyr, forecast, ggplot2, jsonlite, nanoparquet, stats, tools, utils
+DownloadURL: https://github.com/cran/BrazilCrime/archive/refs/tags/0.4.0.tar.gz
+has_news: 1
+news_current: 1
+exported_namespace: 0.654216971559148
 has_vignettes: 1
 export_help: 1
 has_website: 0
 has_maintainer: 1
-size_codebase: 0.570342205323194
+size_codebase: 0.178147268408551
 has_source_control: 0
 has_bug_reports_url: 0
-downloads_1yr: 0.0186393106922518
+downloads_1yr: 0.038258093058147
 reverse_dependencies: 0.246376140522644
 has_examples: 1
-dependencies: 0.622459331201855
+dependencies: 0.119202922022118
+Published: 2026-12-17 08:11:55 UTC
 
 Package: BrazilDataAPI
 Version: 0.3.0
@@ -84909,29 +84912,29 @@ has_examples: 1
 dependencies: 0.817574476193644
 
 Package: ClickHouseHTTP
-Version: 1.1.3
+Version: 1.2.0
 Depends: R (>= 4.1)
 Suggests: knitr, rmarkdown, dplyr, dbplyr, stringi, stringr, testthat (>= 3.0.0), withr
 License: GPL-3
-MD5sum: 8177bd6b0330409b5c448f742c133005
+MD5sum: f7ba17d3feb943e408b7cdc8ef930c94
 NeedsCompilation: no
-Imports: methods, DBI (>= 0.3.0), httr2, jsonlite, arrow, data.table, stats
-DownloadURL: https://github.com/cran/ClickHouseHTTP/archive/refs/tags/1.1.3.tar.gz
+Imports: methods, DBI (>= 0.3.0), httr2, jsonlite, arrow, data.table, stats, utils
+DownloadURL: https://github.com/cran/ClickHouseHTTP/archive/refs/tags/1.2.0.tar.gz
 has_news: 0
 news_current: 0
-exported_namespace: 0.731058578630005
+exported_namespace: 0.710218732760062
 has_vignettes: 1
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.104384133611691
+size_codebase: 0.0932835820895522
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.0364789085233075
+downloads_1yr: 0.04
 reverse_dependencies: 0.350228721939924
-has_examples: 0.666666666666667
-dependencies: 0.182425523806356
-Published: 2026-11-12 13:00:15 UTC
+has_examples: 0.75
+dependencies: 0.119202922022118
+Published: 2026-12-17 07:20:16 UTC
 bugs_status: 0.625
 
 Package: clickR
@@ -96807,29 +96810,30 @@ has_examples: 0.888888888888889
 dependencies: 0.377540668798145
 
 Package: competitiontoolbox
-Version: 0.7.4
-Depends: R (>= 2.10), antitrust (>= 0.99.33), trade (>= 0.8.6), shiny, rhandsontable
+Version: 0.7.5
+Depends: R (>= 2.10), antitrust (>= 0.99.36), trade (>= 0.8.7), shiny, rhandsontable
 Suggests: testthat
 License: CC0
-MD5sum: 9e3344f92860e76394b16ef7e644c2b5
+MD5sum: b9778d1c54519e2ff7f37ba16d4a0bee
 NeedsCompilation: no
 Imports: bslib, ggplot2
-DownloadURL: https://github.com/cran/competitiontoolbox/archive/refs/tags/0.7.4.tar.gz
-has_news: 0
-news_current: 0
+DownloadURL: https://github.com/cran/competitiontoolbox/archive/refs/tags/0.7.5.tar.gz
+has_news: 1
+news_current: 1
 exported_namespace: 0.693596453153698
 has_vignettes: 0
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.903614457831325
+size_codebase: 0.909090909090909
 has_source_control: 1
-has_bug_reports_url: 0
-downloads_1yr: 0.0169349342001783
-reverse_dependencies: 0.398689815024215
+has_bug_reports_url: 1
+downloads_1yr: 0.0168382830063775
+reverse_dependencies: 0.246376140522644
 has_examples: 1
 dependencies: 0.268941421369995
-Published: 2026-08-26 22:50:02 UTC
+Published: 2026-12-17 08:00:43 UTC
+bugs_status: NaN
 
 Package: CompExpDes
 Version: 1.0.9
@@ -99319,14 +99323,14 @@ Published: 2026-07-10 20:40:09 UTC
 bugs_status: 1
 
 Package: conflicted
-Version: 1.2.1
-Depends: R (>= 3.6)
-Suggests: callr, covr, dplyr, Matrix, methods, pkgload, testthat (>= 3.0.0), withr
+Version: 1.3.0
+Depends: R (>= 4.1)
+Suggests: callr, covr, dplyr, Matrix, methods, pkgload, testthat (>= 3.0.0)
 License: MIT + file LICENSE
-MD5sum: ed6e32f996c5b031fb68506c25d95986
+MD5sum: 328fb29737b549e698ec81b619cd6b7b
 NeedsCompilation: no
-Imports: cli (>= 3.4.0), memoise, rlang (>= 1.0.0)
-DownloadURL: https://github.com/cran/conflicted/archive/refs/tags/1.2.1.tar.gz
+Imports: cli (>= 3.4.0), memoise, rlang (>= 1.1.0)
+DownloadURL: https://github.com/cran/conflicted/archive/refs/tags/1.3.0.tar.gz
 has_news: 1
 news_current: 1
 exported_namespace: 0.666185565559974
@@ -99334,15 +99338,15 @@ has_vignettes: 0
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.195058517555267
+size_codebase: 0.0952986022871665
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.97520100002794
+downloads_1yr: 0.974672135009002
 reverse_dependencies: 0.841021492133708
 has_examples: 1
 dependencies: 0.622459331201855
-Published: 2026-12-01 06:00:19 UTC
-bugs_status: 0.7
+Published: 2026-12-16 15:30:15 UTC
+bugs_status: 0.966666666666667
 
 Package: conflr
 Version: 0.1.1
@@ -106419,13 +106423,13 @@ Published: 2026-11-26 08:30:32 UTC
 bugs_status: 1
 
 Package: courieR
-Version: 0.3.2
-Suggests: curl (>= 5.0.0), oysteR (>= 0.1.4), stringr (>= 1.5.0), testthat (>= 3.0.0), withr (>= 3.0.0), mockery (>= 0.4.4), knitr (>= 1.45), rmarkdown (>= 2.26), pkgdown (>= 2.0.0), shinytest2 (>= 0.3.0), chromote (>= 0.1.0)
+Version: 0.3.3
+Suggests: curl (>= 5.0.0), oysteR (>= 0.1.4), stringr (>= 1.5.0), testthat (>= 3.0.0), ps, withr (>= 3.0.0), mockery (>= 0.4.4), knitr (>= 1.45), rmarkdown (>= 2.26), pkgdown (>= 2.0.0), shinytest2 (>= 0.3.0), chromote (>= 0.1.0)
 License: MIT + file LICENSE
-MD5sum: 0aff6b543a0f85ee1ed4e7225e6ac99e
+MD5sum: fe8d2be91ac68efa2413caf9f1622260
 NeedsCompilation: no
-Imports: processx (>= 3.8.0), callr (>= 3.7.0), pak (>= 0.7.0), jsonlite (>= 1.8.0), desc (>= 1.4.0), fs (>= 1.6.0), cli (>= 3.6.0), data.table (>= 1.14.0), shiny (>= 1.8.0), shinyjs (>= 2.1.0), bslib (>= 0.7.0), bsicons (>= 0.1.2), DT (>= 0.31)
-DownloadURL: https://github.com/cran/courieR/archive/refs/tags/0.3.2.tar.gz
+Imports: processx (>= 3.8.0), callr (>= 3.7.0), pak (>= 0.7.0), jsonlite (>= 1.8.0), desc (>= 1.4.0), fs (>= 1.6.0), cli (>= 3.6.0), data.table (>= 1.14.0), shiny (>= 1.8.0), htmltools, shinyjs (>= 2.1.0), bslib (>= 0.7.0), bsicons (>= 0.1.2), DT (>= 0.31)
+DownloadURL: https://github.com/cran/courieR/archive/refs/tags/0.3.3.tar.gz
 has_news: 1
 news_current: 1
 exported_namespace: 0.539983261282338
@@ -106433,14 +106437,14 @@ has_vignettes: 1
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.0792811839323467
+size_codebase: 0.0789473684210526
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.0173921587894272
+downloads_1yr: 0.0187869590245434
 reverse_dependencies: 0.246376140522644
 has_examples: 1
-dependencies: 0.0109869426305932
-Published: 2026-12-07 15:30:08 UTC
+dependencies: 0.00669285092428473
+Published: 2026-12-16 16:30:02 UTC
 bugs_status: 1
 
 Package: coursekata
@@ -118985,55 +118989,55 @@ dependencies: 0.622459331201855
 bugs_status: NaN
 
 Package: daltoolbox
-Version: 1.4.747
+Version: 1.5.757
 Depends: R (>= 4.1.0)
 Suggests: adabag, glmnet, ipred, xgboost, rpart, MASS
 License: MIT + file LICENSE
-MD5sum: 9472a35429e058da5d15a5a715eeaae8
+MD5sum: 156cb8341402d63a5bc18575933cea3f
 NeedsCompilation: no
-Imports: methods, FNN, arules, class, dbscan, dplyr, e1071, ggplot2, mclust, nnet, randomForest, reshape, tree
-DownloadURL: https://github.com/cran/daltoolbox/archive/refs/tags/1.4.747.tar.gz
-has_news: 0
-news_current: 0
-exported_namespace: 0.184130031719032
+Imports: methods, FNN, arules, class, dbscan (>= 1.3.0), dplyr, e1071, ggplot2, mclust, nnet, randomForest, reshape, tree
+DownloadURL: https://github.com/cran/daltoolbox/archive/refs/tags/1.5.757.tar.gz
+has_news: 1
+news_current: 1
+exported_namespace: 0.179073958334289
 has_vignettes: 0
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.0280112044817927
+size_codebase: 0.0273872557969691
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.0491404229423399
+downloads_1yr: 0.0500075999392005
 reverse_dependencies: 0.470525714569983
 has_examples: 1
 dependencies: 0.0109869426305932
-Published: 2026-12-07 05:10:02 UTC
+Published: 2026-12-17 00:20:02 UTC
 bugs_status: 1
 
 Package: daltoolboxdp
-Version: 1.10.747
+Version: 1.12.767
 Depends: R (>= 4.1.0)
 Suggests: testthat (>= 3.0.0), harbinger
 License: MIT + file LICENSE
-MD5sum: 7badd608751f3d6b3300f51c2b89ecad
+MD5sum: 911eab17cde1fe3c4eefacff34982afd
 NeedsCompilation: no
 Imports: tspredit, daltoolbox, reticulate
-DownloadURL: https://github.com/cran/daltoolboxdp/archive/refs/tags/1.10.747.tar.gz
-has_news: 0
-news_current: 0
-exported_namespace: 0.487742929733712
+DownloadURL: https://github.com/cran/daltoolboxdp/archive/refs/tags/1.12.767.tar.gz
+has_news: 1
+news_current: 1
+exported_namespace: 0.44825147377711
 has_vignettes: 0
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.0479846449136276
+size_codebase: 0.0433526011560694
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.0344632259227312
+downloads_1yr: 0.03588438325524
 reverse_dependencies: 0.350228721939924
 has_examples: 1
 dependencies: 0.622459331201855
-Published: 2026-12-08 09:00:09 UTC
+Published: 2026-12-17 04:20:02 UTC
 bugs_status: 1
 
 Package: DALY
@@ -124757,14 +124761,14 @@ dependencies: 0.268941421369995
 bugs_status: 0.64
 
 Package: dcmstan
-Version: 0.1.1
+Version: 0.1.2
 Depends: R (>= 4.3.0)
 Suggests: cmdstanr, dcmdata, knitr, rmarkdown, spelling, testthat (>= 3.0.0), withr
 License: MIT + file LICENSE
-MD5sum: 2928a0bb4c02af6afc10ea75a3d9cd0c
+MD5sum: 52a93959c5705d30ccc73c16235f478f
 NeedsCompilation: no
-Imports: cli, dagitty, dplyr, ggdag, glue, lifecycle, rdcmchecks, rlang (>= 1.1.0), S7 (>= 1.0.0), tibble, tidyr
-DownloadURL: https://github.com/cran/dcmstan/archive/refs/tags/0.1.1.tar.gz
+Imports: cli, dplyr, glue, lifecycle, rdcmchecks, rlang (>= 1.1.0), S7 (>= 1.0.0), tibble, tidyr
+DownloadURL: https://github.com/cran/dcmstan/archive/refs/tags/0.1.2.tar.gz
 has_news: 1
 news_current: 1
 exported_namespace: 0.506313446584661
@@ -124772,15 +124776,15 @@ has_vignettes: 1
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.0352858151023289
+size_codebase: 0.0345144960883571
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.130978865406007
+downloads_1yr: 0.131652985377036
 reverse_dependencies: 0.350228721939924
 has_examples: 1
-dependencies: 0.0293122307513564
-Published: 2026-11-30 17:40:13 UTC
-bugs_status: 0.678571428571429
+dependencies: 0.0758581800212434
+Published: 2026-12-17 01:00:38 UTC
+bugs_status: 0.766666666666667
 
 Package: dcorBSS
 Version: 1.0-1
@@ -131861,28 +131865,29 @@ has_examples: 1
 dependencies: 0.0758581800212434
 
 Package: detectseparation
-Version: 0.4.0
+Version: 0.5.0
 Depends: R (>= 3.3.0)
 Suggests: knitr, rmarkdown, covr, brglm2, AER, tinytest, ROI.plugin.ecos, ROI.plugin.glpk, ROI.plugin.alabama, ROI.plugin.neos
 License: GPL-3
-MD5sum: d2d81521974e7e5781115666acc20833
+MD5sum: 72116e8271596cac18f6e76b64f8343f
 NeedsCompilation: no
-Imports: ROI, ROI.plugin.lpsolve, lpSolveAPI, pkgload
-DownloadURL: https://github.com/cran/detectseparation/archive/refs/tags/0.4.0.tar.gz
+Imports: ROI, ROI.plugin.lpsolve, lpSolveAPI
+DownloadURL: https://github.com/cran/detectseparation/archive/refs/tags/0.5.0.tar.gz
 has_news: 1
 news_current: 1
-exported_namespace: 0.63248519712831
+exported_namespace: 0.622459331201855
 has_vignettes: 1
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.24
+size_codebase: 0.133570792520036
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.217592689186088
-reverse_dependencies: 0.470525714569983
+downloads_1yr: 0.257594805143383
+reverse_dependencies: 0.613750471854878
 has_examples: 1
-dependencies: 0.5
+dependencies: 0.622459331201855
+Published: 2026-12-16 18:00:42 UTC
 bugs_status: 0.896551724137931
 
 Package: detectXOR
@@ -148789,14 +148794,14 @@ has_examples: 1
 dependencies: 0.5
 
 Package: dsROCrate
-Version: 0.2.4
+Version: 0.3.0
 Depends: R (>= 4.1.0)
-Suggests: dsBaseClient, DSI, DSOpal, fs, knitr, MolgenisArmadillo, testthat (>= 3.1.4), withr
+Suggests: dsBaseClient, DSI, DSOpal, DSMolgenisArmadillo, fs, knitr, MolgenisArmadillo, testthat (>= 3.1.4), withr
 License: MIT + file LICENSE
-MD5sum: 62dc10b954a61ef14781830c7280163d
+MD5sum: c692eacfce55ee914a6fe6f7946c052d
 NeedsCompilation: no
-Imports: digest, dplyr, DSMolgenisArmadillo, jsonlite, opalr (>= 3.6.1), purrr, RcppTOML, rmarkdown, rocrateR (>= 0.1.0), tibble, uuid, vtree, xptr, yaml
-DownloadURL: https://github.com/cran/dsROCrate/archive/refs/tags/0.2.4.tar.gz
+Imports: digest, dplyr (>= 1.1.0), jsonlite, opalr (>= 3.6.1), purrr (>= 1.0.0), RcppTOML, rmarkdown, rocrateR (>= 0.1.0), tibble, uuid, vtree, xptr, yaml
+DownloadURL: https://github.com/cran/dsROCrate/archive/refs/tags/0.3.0.tar.gz
 has_news: 1
 news_current: 1
 exported_namespace: 0.612879086374252
@@ -148804,15 +148809,15 @@ has_vignettes: 1
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.0306685749335514
+size_codebase: 0.0293542074363992
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.0157738642030393
+downloads_1yr: 0.0225338529108943
 reverse_dependencies: 0.246376140522644
 has_examples: 0.909090909090909
-dependencies: 0.00669285092428473
-Published: 2026-10-16 09:10:02 UTC
-bugs_status: 0.833333333333333
+dependencies: 0.0109869426305932
+Published: 2026-12-16 13:30:02 UTC
+bugs_status: 0.966666666666667
 
 Package: dsrTest
 Version: 1.0.0
@@ -152429,14 +152434,14 @@ has_examples: 1
 dependencies: 0.182425523806356
 
 Package: DynForest
-Version: 1.2.0
+Version: 1.3.0
 Depends: R (>= 4.4.0)
-Suggests: knitr, rmarkdown
+Suggests: cmprsk, dplyr, knitr, rmarkdown, testthat (>= 3.0.0), tibble
 License: LGPL (>= 3)
-MD5sum: d8386175290aa2888c80a76ebff5639e
+MD5sum: 07d59f4b555566559d8438b6d6fa2968
 NeedsCompilation: no
-Imports: DescTools, cli, cmprsk, doParallel, doRNG, foreach, ggplot2, lcmm, methods, pbapply, pec, prodlim, stringr, survival, zoo
-DownloadURL: https://github.com/cran/DynForest/archive/refs/tags/1.2.0.tar.gz
+Imports: DescTools, cli, future (>= 1.33.0), future.apply (>= 1.11.0), ggplot2, lcmm, methods, parallelly, pec, prodlim, progressr, stringr, survival
+DownloadURL: https://github.com/cran/DynForest/archive/refs/tags/1.3.0.tar.gz
 has_news: 1
 news_current: 1
 exported_namespace: 0.643035173277501
@@ -152444,13 +152449,15 @@ has_vignettes: 1
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.056390977443609
+size_codebase: 0.0557620817843866
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.034575084313776
+downloads_1yr: 0.0405955982526047
 reverse_dependencies: 0.246376140522644
 has_examples: 1
-dependencies: 0.00407013771589604
+dependencies: 0.0109869426305932
+Published: 2026-12-17 04:20:40 UTC
+bugs_status: 1
 
 Package: dyngen
 Version: 1.1.1
@@ -166061,14 +166068,14 @@ has_examples: 1
 dependencies: 0.5
 
 Package: envalysis
-Version: 0.7.0
+Version: 0.7.1
 Depends: R (>= 4.1.0)
 Suggests: knitr, rmarkdown, testthat (>= 3.0.0), MASS, investr, data.table, tibble, soiltexture
 License: GPL (>= 3)
-MD5sum: a4dc18016dacce02b186688936893ee6
+MD5sum: 1d717eb10065169f5985e9e657bd3ee5
 NeedsCompilation: no
 Imports: drc, lmtest, ggplot2 (>= 3.4.0)
-DownloadURL: https://github.com/cran/envalysis/archive/refs/tags/0.7.0.tar.gz
+DownloadURL: https://github.com/cran/envalysis/archive/refs/tags/0.7.1.tar.gz
 has_news: 1
 news_current: 1
 exported_namespace: 0.562176500885798
@@ -166079,10 +166086,11 @@ has_maintainer: 1
 size_codebase: 0.201884253028264
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.0378077411574531
+downloads_1yr: 0.0316583174094923
 reverse_dependencies: 0.246376140522644
 has_examples: 0.666666666666667
 dependencies: 0.622459331201855
+Published: 2026-12-17 08:11:48 UTC
 bugs_status: 1
 
 Package: envar
@@ -166922,29 +166930,29 @@ has_examples: 1
 dependencies: 0.880797077977882
 
 Package: epibyhand
-Version: 0.3.0
+Version: 0.4.0
 Depends: R (>= 4.0.0)
 Suggests: testthat (>= 3.0.0), knitr, rmarkdown
 License: MIT + file LICENSE
-MD5sum: bb826d74b4f28a6a9db66aba82e5fe58
+MD5sum: 1e5c8c262976047744ac93d372f331f3
 NeedsCompilation: no
 Imports: stats
-DownloadURL: https://github.com/cran/epibyhand/archive/refs/tags/0.3.0.tar.gz
+DownloadURL: https://github.com/cran/epibyhand/archive/refs/tags/0.4.0.tar.gz
 has_news: 1
 news_current: 1
-exported_namespace: 0.547194050686571
+exported_namespace: 0.493811596420431
 has_vignettes: 1
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.0873108265424913
+size_codebase: 0.053248136315229
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.00445341173815794
+downloads_1yr: 0.0080152368859614
 reverse_dependencies: 0.246376140522644
 has_examples: 1
 dependencies: 0.817574476193644
-Published: 2026-11-03 03:40:02 UTC
+Published: 2026-12-16 15:50:14 UTC
 bugs_status: NaN
 
 Package: epicasting
@@ -179556,14 +179564,14 @@ dependencies: 0.0474258731775666
 bugs_status: 1
 
 Package: fable.bayesRecon
-Version: 0.2.1
+Version: 0.2.2
 Depends: R (>= 4.1)
 Suggests: testthat (>= 3.0.0), cli, fable, fable.intermittent (>= 0.3.0), ggtime, tsibbledata, tibble, ggplot2, scales, tidyr, knitr, rmarkdown
 License: LGPL (>= 3)
-MD5sum: 9325707cc6492226e6350bb7e1dc1db5
+MD5sum: 7a17bd2aef9e5d3e69a599e79f9cc9bd
 NeedsCompilation: no
 Imports: stats, bayesRecon, fabletools (>= 0.7.0), purrr, vctrs, distributional, dplyr, tsibble, rlang
-DownloadURL: https://github.com/cran/fable.bayesRecon/archive/refs/tags/0.2.1.tar.gz
+DownloadURL: https://github.com/cran/fable.bayesRecon/archive/refs/tags/0.2.2.tar.gz
 has_news: 1
 news_current: 1
 exported_namespace: 0.679178699175393
@@ -179574,12 +179582,12 @@ has_maintainer: 1
 size_codebase: 0.294117647058824
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.00917503913758588
+downloads_1yr: 0.0185494160369026
 reverse_dependencies: 0.246376140522644
 has_examples: 1
 dependencies: 0.0758581800212434
-Published: 2026-09-11 16:40:02 UTC
-bugs_status: 0.909090909090909
+Published: 2026-12-16 13:20:02 UTC
+bugs_status: 0.923076923076923
 
 Package: fable.intermittent
 Version: 0.3.0
@@ -182954,14 +182962,14 @@ has_examples: 0.975
 dependencies: 0.5
 
 Package: fastdid
-Version: 1.0.6
+Version: 1.0.7
 Depends: R (>= 4.1.0)
-Suggests: did, knitr, parallel, rmarkdown, tinytest
+Suggests: did, knitr, rmarkdown, tinytest
 License: MIT + file LICENSE
-MD5sum: b204159331ea7a00f0f5dff1d4b00417
+MD5sum: 106d1005eda85bf42b9501013ad7b50e
 NeedsCompilation: no
-Imports: data.table (>= 1.15.0), stringr, BMisc, collapse, dreamerr (>= 1.4.0), ggplot2
-DownloadURL: https://github.com/cran/fastdid/archive/refs/tags/1.0.6.tar.gz
+Imports: data.table (>= 1.15.0), stringr, BMisc, collapse, dreamerr (>= 1.4.0), parglm, ggplot2, parallel
+DownloadURL: https://github.com/cran/fastdid/archive/refs/tags/1.0.7.tar.gz
 has_news: 1
 news_current: 1
 exported_namespace: 0.693596453153698
@@ -182969,13 +182977,14 @@ has_vignettes: 1
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.110782865583456
+size_codebase: 0.0929944203347799
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.0308136642350858
+downloads_1yr: 0.0227440045344678
 reverse_dependencies: 0.246376140522644
 has_examples: 1
-dependencies: 0.268941421369995
+dependencies: 0.119202922022118
+Published: 2026-12-16 18:20:02 UTC
 bugs_status: 1
 
 Package: fastDummies
@@ -184768,30 +184777,30 @@ has_examples: 1
 dependencies: 0.622459331201855
 
 Package: FastSurvival
-Version: 2.0.0
+Version: 2.1.0
 Depends: R (>= 4.1.0)
-Suggests: survival, survRM2, survAH, simtrial, gsDesign, nph, nphRCT, rpsftm, microbenchmark, testthat (>= 3.1.7), knitr, rmarkdown
+Suggests: DesignComplexSurvival (>= 0.4.0), survival, survRM2, survAH, simtrial, gsDesign, nph, nphRCT, rpsftm, microbenchmark, testthat (>= 3.1.7), knitr, rmarkdown
 License: MIT + file LICENSE
-MD5sum: a231c086a559cd15b1204a73cbe5c52f
+MD5sum: 22f58512023f06b8065b43ca3a1d47c6
 NeedsCompilation: yes
-Imports: graphics, grDevices, stats, dqrng (>= 0.4.0), Rcpp, mvtnorm
+Imports: graphics, grDevices, stats, dqrng (>= 0.4.0), Rcpp, mvtnorm (>= 1.2-5)
 LinkingTo: Rcpp, dqrng (>= 0.4.0)
-DownloadURL: https://github.com/cran/FastSurvival/archive/refs/tags/2.0.0.tar.gz
+DownloadURL: https://github.com/cran/FastSurvival/archive/refs/tags/2.1.0.tar.gz
 has_news: 1
 news_current: 1
-exported_namespace: 0.532943707051472
+exported_namespace: 0.432737553607066
 has_vignettes: 1
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.0233354075917859
+size_codebase: 0.0127075567604202
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.0143704784245698
+downloads_1yr: 0.0184723503661098
 reverse_dependencies: 0.246376140522644
 has_examples: 1
 dependencies: 0.119202922022118
-Published: 2026-11-16 04:20:02 UTC
+Published: 2026-12-16 15:50:21 UTC
 bugs_status: 1
 
 Package: fastText
@@ -197457,14 +197466,14 @@ dependencies: 0.0179862099620915
 bugs_status: NaN
 
 Package: fMRIscrub
-Version: 0.15.0
+Version: 0.15.2
 Depends: R (>= 3.5.0)
-Suggests: corpcor, cowplot, ciftiTools, gifti, gsignal, knitr, rmarkdown, RNifti, ggplot2, fastICA, oro.nifti, testthat (>= 3.0.0), covr
+Suggests: corpcor, cowplot, ciftiTools, gifti, gsignal, knitr, rmarkdown, RNifti, ggplot2, fastICA, oro.nifti, pesel, testthat (>= 3.0.0), covr
 License: GPL-3
-MD5sum: aea80bb302dabf8093a54a5e0f17c051
+MD5sum: 41fc7a259f4a151adaddbf07a3f2ea12
 NeedsCompilation: no
-Imports: MASS, e1071, fMRItools (>= 0.2.2), pesel, robustbase, stats, utils
-DownloadURL: https://github.com/cran/fMRIscrub/archive/refs/tags/0.15.0.tar.gz
+Imports: e1071, fMRItools (>= 0.2.2), robustbase, stats, utils
+DownloadURL: https://github.com/cran/fMRIscrub/archive/refs/tags/0.15.2.tar.gz
 has_news: 1
 news_current: 1
 exported_namespace: 0.586280996051124
@@ -197472,13 +197481,14 @@ has_vignettes: 0
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.136612021857923
+size_codebase: 0.109409190371991
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.0212071778140294
-reverse_dependencies: 0.398689815024215
-has_examples: 0.896551724137931
-dependencies: 0.182425523806356
+downloads_1yr: 0.0378694581280788
+reverse_dependencies: 0.350228721939924
+has_examples: 0.967741935483871
+dependencies: 0.377540668798145
+Published: 2026-12-16 12:50:08 UTC
 bugs_status: 1
 
 Package: fMRItools
@@ -203235,15 +203245,15 @@ has_examples: 1
 dependencies: 0.622459331201855
 
 Package: freqTLS
-Version: 0.2.0
+Version: 1.4.0.1
 Depends: R (>= 4.2)
 Suggests: digest, glmmTMB, knitr, patchwork, rmarkdown, testthat (>= 3.0.0), withr
 License: GPL (>= 3)
-MD5sum: 5191197e944fbc364036bb5d9ee88768
+MD5sum: cfe12358ec7d7e47c8ecba4f887cb94c
 NeedsCompilation: yes
-Imports: cli, ggplot2, MASS, nloptr, parallel, rlang, stats, tibble, TMB, utils
+Imports: cli (>= 3.0.0), ggplot2 (>= 3.4.0), MASS, nlme, nloptr, parallel, rlang, stats, tibble, TMB, utils
 LinkingTo: RcppEigen, TMB
-DownloadURL: https://github.com/cran/freqTLS/archive/refs/tags/0.2.0.tar.gz
+DownloadURL: https://github.com/cran/freqTLS/archive/refs/tags/1.4.0.1.tar.gz
 has_news: 1
 news_current: 1
 exported_namespace: 0.373374542849293
@@ -203251,15 +203261,15 @@ has_vignettes: 1
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.0185942729639271
+size_codebase: 0.0172950536146662
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.00939097357055108
+downloads_1yr: 0.0111346241322707
 reverse_dependencies: 0.246376140522644
-has_examples: 0.983050847457627
-dependencies: 0.0179862099620915
-Published: 2026-12-04 13:30:43 UTC
-bugs_status: 0.966666666666667
+has_examples: 0.982142857142857
+dependencies: 0.0109869426305932
+Published: 2026-12-17 08:10:56 UTC
+bugs_status: 1
 
 Package: frequency
 Version: 0.4.1
@@ -211920,14 +211930,14 @@ dependencies: 0.5
 Published: 2026-12-12 09:50:08 UTC
 
 Package: GCCfactor
-Version: 1.2.1
+Version: 1.2.2
 Depends: R (>= 2.10)
 Suggests: plm
 License: GPL (>= 3)
-MD5sum: a6b8297113ebdbd6c30128220a3a9eb6
+MD5sum: f272eae632f76240759a574397bdbcb0
 NeedsCompilation: no
 Imports: stats, stringr, sandwich, Matrix, reshape2
-DownloadURL: https://github.com/cran/GCCfactor/archive/refs/tags/1.2.1.tar.gz
+DownloadURL: https://github.com/cran/GCCfactor/archive/refs/tags/1.2.2.tar.gz
 has_news: 0
 news_current: 0
 exported_namespace: 0.586280996051124
@@ -211935,14 +211945,14 @@ has_vignettes: 0
 export_help: 1
 has_website: 0
 has_maintainer: 1
-size_codebase: 0.191815856777494
+size_codebase: 0.205479452054795
 has_source_control: 0
 has_bug_reports_url: 0
-downloads_1yr: 0.0279181895948363
+downloads_1yr: 0.0278866904726415
 reverse_dependencies: 0.246376140522644
 has_examples: 1
 dependencies: 0.377540668798145
-Published: 2026-07-28 11:30:02 UTC
+Published: 2026-12-16 16:20:02 UTC
 
 Package: GCD
 Version: 4.0.7
@@ -229679,15 +229689,15 @@ has_examples: 1
 dependencies: 0.377540668798145
 
 Package: GillespieSSA2
-Version: 0.3.0
+Version: 0.4.0
 Depends: R (>= 3.3)
 Suggests: covr, ggplot2, GillespieSSA, knitr, rmarkdown, testthat (>= 2.1.0)
 License: GPL (>= 3)
-MD5sum: 00b66f0bab5e9e55a19b884cdf0e6c99
+MD5sum: 707dce20baa668c3eeba89ef231281d2
 NeedsCompilation: yes
-Imports: assertthat, dplyr, dynutils, Matrix, methods, purrr, Rcpp (>= 0.12.3), RcppXPtrUtils, readr, rlang, stringr, tidyr
+Imports: assertthat, dplyr, dynutils, Matrix, methods, purrr, Rcpp (>= 0.12.3), readr, rlang (>= 1.0.0), stringr, tidyr (>= 1.0.0)
 LinkingTo: Rcpp
-DownloadURL: https://github.com/cran/GillespieSSA2/archive/refs/tags/0.3.0.tar.gz
+DownloadURL: https://github.com/cran/GillespieSSA2/archive/refs/tags/0.4.0.tar.gz
 has_news: 1
 news_current: 1
 exported_namespace: 0.622459331201855
@@ -229695,13 +229705,15 @@ has_vignettes: 1
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.246305418719212
+size_codebase: 0.206043956043956
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.0475222879784614
+downloads_1yr: 0.0355930459829236
 reverse_dependencies: 0.350228721939924
 has_examples: 1
-dependencies: 0.0109869426305932
+dependencies: 0.0179862099620915
+Published: 2026-12-16 12:50:15 UTC
+bugs_status: 0.966666666666667
 
 Package: gilmour
 Version: 0.1.1
@@ -229969,14 +229981,14 @@ dependencies: 0.5
 bugs_status: NaN
 
 Package: GiniDecompLY
-Version: 1.0.1
+Version: 1.0.2
 Depends: R (>= 2.10)
-Suggests: knitr, rmarkdown, dineq, testthat (>= 3.0.0)
+Suggests: knitr, rmarkdown, testthat (>= 3.0.0)
 License: GPL-3
-MD5sum: 61c03d5526582b305db558b6ea5b182e
+MD5sum: 7f8a45c6a995cf1019bf03ea09fa20b1
 NeedsCompilation: no
 Imports: dplyr, tidyr, magrittr,
-DownloadURL: https://github.com/cran/GiniDecompLY/archive/refs/tags/1.0.1.tar.gz
+DownloadURL: https://github.com/cran/GiniDecompLY/archive/refs/tags/1.0.2.tar.gz
 has_news: 0
 news_current: 0
 exported_namespace: 0.666185565559974
@@ -229987,10 +229999,12 @@ has_maintainer: 1
 size_codebase: 0.666666666666667
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.0144999901449999
+downloads_1yr: 0.015302203753668
 reverse_dependencies: 0.246376140522644
 has_examples: 1
 dependencies: 0.622459331201855
+Published: 2026-12-16 13:21:03 UTC
+bugs_status: 1
 
 Package: GiniDistance
 Version: 0.1.1
@@ -231276,29 +231290,29 @@ Published: 2026-12-09 19:50:02 UTC
 bugs_status: 1
 
 Package: glazelite
-Version: 0.2.0
+Version: 0.3.0
 Depends: R (>= 4.3.0)
 Suggests: jsonlite
 License: MIT + file LICENSE
-MD5sum: fc7291e0f8b466358617cba43c6e8236
+MD5sum: ab323ad1d30a1ed8c7310d577abb03f6
 NeedsCompilation: yes
-DownloadURL: https://github.com/cran/glazelite/archive/refs/tags/0.2.0.tar.gz
+DownloadURL: https://github.com/cran/glazelite/archive/refs/tags/0.3.0.tar.gz
 has_news: 1
 news_current: 1
-exported_namespace: 0.6036851467291
+exported_namespace: 0.539983261282338
 has_vignettes: 0
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.344036697247706
+size_codebase: 0.251677852348993
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.000419823674056796
+downloads_1yr: 0.0010987913295375
 reverse_dependencies: 0.246376140522644
 has_examples: 1
 dependencies: 0.880797077977882
-Published: 2026-12-14 08:50:10 UTC
-bugs_status: 0
+Published: 2026-12-16 15:50:08 UTC
+bugs_status: 1
 
 Package: glba
 Version: 0.2.1
@@ -233285,13 +233299,13 @@ has_examples: 1
 dependencies: 0.880797077977882
 
 Package: globals
-Version: 0.20.0
+Version: 0.21.0
 Depends: R (>= 3.1.2)
 License: LGPL (>= 2.1)
-MD5sum: 7f5bcbc401ed1bf3d12f730446bc8fa9
+MD5sum: 75b598f54678fdd1bada8ec5390422f2
 NeedsCompilation: no
 Imports: codetools
-DownloadURL: https://github.com/cran/globals/archive/refs/tags/0.20.0.tar.gz
+DownloadURL: https://github.com/cran/globals/archive/refs/tags/0.21.0.tar.gz
 has_news: 1
 news_current: 1
 exported_namespace: 0.63248519712831
@@ -233299,14 +233313,14 @@ has_vignettes: 0
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.0728508984944148
+size_codebase: 0.0724287783679382
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.963931738651302
+downloads_1yr: 0.963831637720323
 reverse_dependencies: 0.731704224356449
 has_examples: 1
 dependencies: 0.817574476193644
-Published: 2026-10-11 20:40:02 UTC
+Published: 2026-12-17 06:00:08 UTC
 bugs_status: 0.833333333333333
 
 Package: globaltrends
@@ -237885,30 +237899,29 @@ dependencies: 0.880797077977882
 Published: 2026-10-22 12:40:10 UTC
 
 Package: gpboost
-Version: 1.8.0
+Version: 1.9.0
 Depends: R (>= 3.5), R6 (>= 2.4.0)
-Suggests: testthat
+Suggests: bbotk, DiceKriging, lgr, mlr3learners, mlr3mbo, mlrMBO, paradox, ParamHelpers, randomForest, ranger, rgenoud, smoof, testthat, treeshap (>= 0.4.0)
 License: Apache License (== 2.0) | file LICENSE
-MD5sum: 00e9b897b9d8887ca98a34e3199565c3
+MD5sum: 7a0503cb62d77eb4fcbc64c0194bc3be
 NeedsCompilation: yes
 Imports: data.table (>= 1.9.6), graphics, RJSONIO, Matrix (>= 1.1-0), methods, stats, utils
-DownloadURL: https://github.com/cran/gpboost/archive/refs/tags/1.8.0.tar.gz
+DownloadURL: https://github.com/cran/gpboost/archive/refs/tags/1.9.0.tar.gz
 has_news: 0
 news_current: 0
-exported_namespace: 0.394830748992765
+exported_namespace: 0.365220679901778
 has_vignettes: 0
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.0196489389572963
+size_codebase: 0.0169548999660902
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.0748336242467603
-reverse_dependencies: 0.398689815024215
-has_examples: 0.985714285714286
+downloads_1yr: 0.0851315580819478
+reverse_dependencies: 0.43732917979627
+has_examples: 0.987012987012987
 dependencies: 0.119202922022118
-Published: 2026-10-19 18:50:02 UTC
-bugs_status: 0.9
+Published: 2026-12-16 20:40:17 UTC
 
 Package: gpbStat
 Version: 0.4.4
@@ -242443,14 +242456,14 @@ has_examples: 1
 dependencies: 0.622459331201855
 
 Package: gridpattern
-Version: 1.6.1
+Version: 1.6.2
 Depends: R (>= 4.1.0)
 Suggests: ambient, aqp, aRtsy, ggplot2 (>= 3.5.0), gtable, knitr, magick (>= 2.7.4), ragg (>= 1.2.0), rmarkdown, scales, svglite (>= 2.1.0), testthat, Unicode, vdiffr (>= 1.0.6), withr
 License: MIT + file LICENSE
-MD5sum: 0cc51a516065f650d8b7dc63e6125f7a
+MD5sum: 18cb845b3428601aeb70da3015af1202
 NeedsCompilation: no
 Imports: glue, grDevices, grid, memoise, png, rlang (>= 1.0.0), sf, utils
-DownloadURL: https://github.com/cran/gridpattern/archive/refs/tags/1.6.1.tar.gz
+DownloadURL: https://github.com/cran/gridpattern/archive/refs/tags/1.6.2.tar.gz
 has_news: 1
 news_current: 1
 exported_namespace: 0.33124435160488
@@ -242461,12 +242474,11 @@ has_maintainer: 1
 size_codebase: 0.0157894736842105
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.458884219260114
+downloads_1yr: 0.45932891905433
 reverse_dependencies: 0.5
 has_examples: 1
 dependencies: 0.119202922022118
-Published: 2026-12-14 08:30:33 UTC
-bugs_status: 0.866666666666667
+Published: 2026-12-16 12:40:02 UTC
 
 Package: gridsampler
 Version: 0.6
@@ -246529,29 +246541,29 @@ has_examples: 0.75
 dependencies: 0.622459331201855
 
 Package: guidedPLS
-Version: 1.2.1
+Version: 1.3.1
 Depends: R (>= 3.4.0)
 Suggests: fields, iTensor (>= 1.0.6), knitr, rmarkdown, testthat
 License: MIT + file LICENSE
-MD5sum: 4ce1e972cea7161529d8861059f85736
+MD5sum: 02974cfe1919711f746049c5cdaa8baf
 NeedsCompilation: no
 Imports: irlba, Matrix, stats
-DownloadURL: https://github.com/cran/guidedPLS/archive/refs/tags/1.2.1.tar.gz
+DownloadURL: https://github.com/cran/guidedPLS/archive/refs/tags/1.3.1.tar.gz
 has_news: 0
 news_current: 0
-exported_namespace: 0.643035173277501
+exported_namespace: 0.63248519712831
 has_vignettes: 1
 export_help: 0
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.16629711751663
+size_codebase: 0.122149837133551
 has_source_control: 1
 has_bug_reports_url: 0
-downloads_1yr: 0.0354628170915989
+downloads_1yr: 0.0367202250221554
 reverse_dependencies: 0.246376140522644
 has_examples: 1
 dependencies: 0.622459331201855
-Published: 2026-06-28 13:10:02 UTC
+Published: 2026-12-17 08:00:24 UTC
 
 Package: guideR
 Version: 0.12.0
@@ -276626,30 +276638,30 @@ Published: 2026-09-01 19:20:08 UTC
 bugs_status: 1
 
 Package: insight
-Version: 1.7.0
-Depends: R (>= 3.6)
-Suggests: AER, afex, aod, ape, BayesFactor, bayestestR, bbmle, BSDA, bdsmatrix, betareg, biglm, BH, blavaan (>= 0.5-5), blme, boot, brms, broom, car, carData, censReg, cgam, clubSandwich, cobalt, coxme, cplm, crch, curl, datawizard (>= 1.2.0), dbarts, effectsize, emmeans, epiR, estimatr, feisr, fixest (>= 0.11.2), fungible, fwb, gam, gamlss, gamlss.data, gamlss.dist, gamm4, gbm, gee, geepack, geoR, GLMMadaptive, glmmTMB (>= 1.1.12), glmtoolbox, gmnl, grDevices, gt, httptest2, httr2, interp, ivreg, JM, knitr, lavaan, lavaSearch2, lcmm, lfe, lme4, lmerTest, lmtest, logistf, logitr, marginaleffects (>= 0.29.0), MASS, Matrix, mclogit, mclust, MCMCglmm, merTools, metaBMA, metadat, metafor, metaplus, mgcv, mhurdle, mice (>= 3.17.0), mlogit, mmrm, modelbased (>= 0.9.0), multgee, MuMIn, mvtnorm, nestedLogit, nlme, nnet, nonnest2, ordinal, panelr, parameters (>= 0.28.0), parsnip, pbkrtest, performance, phylolm, plm, PROreg (>= 1.3.0), pscl, psych, quantreg, Rcpp, RcppEigen, reformulas,
-        recipes, rmarkdown, rms, robustbase, robustlmm, rpart, rstan, rstanarm (>= 2.21.1), rstantools (>= 2.1.0), rstpm2, rstudioapi, RWiener, sandwich, sdmTMB, sampleSelection, serp, speedglm, splines, statmod, survey, survival, svylme, testthat, tidymodels, tinytable (>= 0.13.0), TMB, truncreg, tune, tweedie, VGAM, WeightIt, withr, workflows
-License: GPL-3
-MD5sum: 744c31e49845a7b850176e43df64380e
+Version: 1.8.0
+Depends: R (>= 4.0)
+Suggests: AER, afex, aod, ape, bartisan, BayesFactor, bayestestR, bbmle, BSDA, bdsmatrix, betareg, bife, biglm, BH, blavaan (>= 0.5-5), blme, boot, brms, broom, car, carData, censReg, cgam, clubSandwich, cobalt, coxme, cplm, crch, curl, data.table, datawizard, dbarts, did, DirichletReg, effectsize, emmeans, epiR, earth, estimatr, fable, fabletools, fastglm, feisr, fixest (>= 0.11.2), Formula, fungible, fwb, gam, gamlss, gamlss.data, gamlss.dist, gamm4, gbm, gee, geepack, geoR, GLMMadaptive, glmmTMB (>= 1.1.12), glmnet, glmtoolbox, gmnl, grDevices, gt, h2o, httptest2, httr2, interp, ivreg, JM, knitr, lavaan, lavaSearch2, lcmm, lfe, lme4, lmerTest, lmtest, logistf, logitr, marginaleffects (>= 0.29.0), MASS, Matrix, mclogit, mclust, MCMCglmm, merTools, metadat, metafor, metaplus, mgcv, mhurdle, mice (>= 3.17.0), mlogit, mmrm, modelbased, multgee, MuMIn, mvtnorm, nestedLogit, nlme, nnet, nonnest2, ordinal, panelr, parameters (>= 0.28.0), parsnip, pbkrtest, performance, phylolm, plm,
+        PROreg (>= 1.3.0), pscl, psych, quantreg, Rcpp, RcppEigen, reformulas, recipes, rmarkdown, rms, robustbase, robustlmm, rpart, rstan, rstanarm (>= 2.21.1), rstantools (>= 2.1.0), rstpm2, rstudioapi, RWiener, saemix, sandwich, sdmTMB, segmented, sampleSelection, serp, spaMM, spatialreg, spdep, speedglm, splines, statmod, survey, survival, svylme, testthat, tibble, tidymodels, tinytable (>= 0.13.0), TMB, truncreg, tsibble, tune, tweedie, unmarked, VGAM, WeightIt, withr, workflows
+License: MIT + file LICENSE
+MD5sum: 0747959b0dbacbb5a35bfb57de4b2736
 NeedsCompilation: no
 Imports: methods, stats, utils
-DownloadURL: https://github.com/cran/insight/archive/refs/tags/1.7.0.tar.gz
+DownloadURL: https://github.com/cran/insight/archive/refs/tags/1.8.0.tar.gz
 has_news: 1
 news_current: 1
-exported_namespace: 0.172593510556469
+exported_namespace: 0.171018354870504
 has_vignettes: 1
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.00436071864643293
+size_codebase: 0.00396102352847976
 has_source_control: 0
 has_bug_reports_url: 1
-downloads_1yr: 0.938172987036112
-reverse_dependencies: 0.927988975360242
-has_examples: 0.973684210526316
+downloads_1yr: 0.936387712650576
+reverse_dependencies: 0.934433969329331
+has_examples: 0.973913043478261
 dependencies: 0.622459331201855
-Published: 2026-10-30 10:40:11 UTC
+Published: 2026-12-16 18:00:15 UTC
 
 Package: InSilicoVA
 Version: 1.4.2
@@ -300233,29 +300245,29 @@ has_examples: 1
 dependencies: 0.731058578630005
 
 Package: languageserver
-Version: 0.3.22
+Version: 0.3.23
 Depends: R (>= 4.0.0)
-Suggests: covr (>= 3.4.0), lintr (>= 3.3.0-1), magrittr (>= 1.5), methods, mockery (>= 0.4.2), pacman, purrr (>= 0.3.3), testthat (>= 3.3.0), withr (>= 2.3.0), rmarkdown (>= 2.0), S7, stats4, stringr, styler (>= 1.5.1)
+Suggests: covr (>= 4.0.0), glue, knitr, lintr (>= 3.3.0-1), magrittr (>= 1.5), methods, mockery (>= 0.4.2), pacman, purrr (>= 0.3.3), testthat (>= 3.3.0), withr (>= 2.3.0), rlang, rmarkdown (>= 2.0), roxygen2 (>= 7.0.0), S7, stats4, stringi (>= 1.1.7), stringr, styler (>= 1.5.1)
 License: MIT + file LICENSE
-MD5sum: 42ad225cbc62d430504e549b94a708a3
+MD5sum: e67f1bf6feeaed205175c5d0200eb1df
 NeedsCompilation: yes
-Imports: callr (>= 3.0.0), collections (>= 0.3.0), digest, fs (>= 1.3.1), jsonlite (>= 1.6), parallel, processx (>= 3.4.1), ps, R6 (>= 2.4.1), roxygen2 (>= 7.0.0), stringi (>= 1.1.7), tools, utils, xml2 (>= 1.2.2), xmlparsedata (>= 1.0.3)
-DownloadURL: https://github.com/cran/languageserver/archive/refs/tags/0.3.22.tar.gz
+Imports: callr (>= 3.0.0), collections (>= 0.3.0), digest, fs (>= 1.3.1), jsonlite (>= 1.6), parallel, processx (>= 3.4.1), ps, R6 (>= 2.4.1), tools, utils, xml2 (>= 1.2.2), xmlparsedata (>= 1.0.3)
+DownloadURL: https://github.com/cran/languageserver/archive/refs/tags/0.3.23.tar.gz
 has_news: 1
 news_current: 1
-exported_namespace: 0.731058578630005
-has_vignettes: 0
+exported_namespace: 0.666185565559974
+has_vignettes: 1
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.00480476632819757
+size_codebase: 0.0028666437335168
 has_source_control: 1
 has_bug_reports_url: 0
-downloads_1yr: 0.687260232845181
+downloads_1yr: 0.694026166882208
 reverse_dependencies: 0.470525714569983
-has_examples: 0.666666666666667
-dependencies: 0.00407013771589604
-Published: 2026-11-16 08:20:02 UTC
+has_examples: 0.363636363636364
+dependencies: 0.0109869426305932
+Published: 2026-12-16 17:00:10 UTC
 
 Package: languageserversetup
 Version: 0.1.2
@@ -304254,30 +304266,30 @@ has_examples: 1
 dependencies: 0.817574476193644
 
 Package: learner
-Version: 1.0.0
+Version: 2.0.0
 Depends: R (>= 2.10)
-Suggests: testthat (>= 3.0.0)
+Suggests: testthat (>= 3.0.0), ggplot2 (>= 3.4.0), knitr, rmarkdown
 License: GPL (>= 3)
-MD5sum: b1611f67fa02b19934759ce3e5e38788
+MD5sum: 86bd2948bb21c8ad1d60f3d757ee02a3
 NeedsCompilation: yes
-Imports: ScreeNOT, Rcpp (>= 1.0.11), RcppEigen
+Imports: ScreeNOT, Rcpp (>= 1.0.11), graphics, grDevices, stats
 LinkingTo: Rcpp, RcppEigen
-DownloadURL: https://github.com/cran/learner/archive/refs/tags/1.0.0.tar.gz
+DownloadURL: https://github.com/cran/learner/archive/refs/tags/2.0.0.tar.gz
 has_news: 1
 news_current: 1
-exported_namespace: 0.693596453153698
-has_vignettes: 0
+exported_namespace: 0.643035173277501
+has_vignettes: 1
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.561797752808989
+size_codebase: 0.181818181818182
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.0169284913784629
+downloads_1yr: 0.0194988985704294
 reverse_dependencies: 0.246376140522644
 has_examples: 1
-dependencies: 0.377540668798145
-bugs_status: 1
+dependencies: 0.182425523806356
+Published: 2026-12-17 01:00:31 UTC
 
 Package: LearnGeom
 Version: 1.5
@@ -309868,13 +309880,13 @@ has_examples: 1
 dependencies: 0.880797077977882
 
 Package: listenv
-Version: 1.1.0
+Version: 1.2.0
 Depends: R (>= 3.1.2)
 Suggests: R.utils, R.rsp, markdown
 License: Apache License (>= 2)
-MD5sum: d46f5ee5a4fe464bb52a2a17289b7818
+MD5sum: dc6281a68cb8d2390d0c84253f5b6ac9
 NeedsCompilation: no
-DownloadURL: https://github.com/cran/listenv/archive/refs/tags/1.1.0.tar.gz
+DownloadURL: https://github.com/cran/listenv/archive/refs/tags/1.2.0.tar.gz
 has_news: 1
 news_current: 1
 exported_namespace: 0.63248519712831
@@ -309882,15 +309894,14 @@ has_vignettes: 1
 export_help: 0.875
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.108616944243302
+size_codebase: 0.108459869848156
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.959757190987542
+downloads_1yr: 0.958703692385456
 reverse_dependencies: 0.664796161341598
 has_examples: 1
 dependencies: 0.880797077977882
-Published: 2026-10-04 19:50:02 UTC
-bugs_status: 0.866666666666667
+Published: 2026-12-17 00:30:16 UTC
 
 Package: LISTO
 Version: 0.8.1
@@ -317878,29 +317889,29 @@ has_examples: 1
 dependencies: 0.731058578630005
 
 Package: lssdoc
-Version: 0.3.0
+Version: 0.4.0
 Depends: R (>= 4.1)
-Suggests: flextable, knitr, officer, rmarkdown, testthat (>= 3.0.0), zip
+Suggests: flextable, gdtools, knitr, officer, rmarkdown, testthat (>= 3.0.0), zip
 License: MIT + file LICENSE
-MD5sum: 4eba218fcff2888e9a359a0d9ae087e7
+MD5sum: b6aed2a575673b5a39ea1a650ba34925
 NeedsCompilation: no
 Imports: cli, lifecycle, rlang, xml2
-DownloadURL: https://github.com/cran/lssdoc/archive/refs/tags/0.3.0.tar.gz
+DownloadURL: https://github.com/cran/lssdoc/archive/refs/tags/0.4.0.tar.gz
 has_news: 1
 news_current: 1
-exported_namespace: 0.6036851467291
+exported_namespace: 0.594831368414695
 has_vignettes: 1
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.0145419292292777
+size_codebase: 0.00945477466120391
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.00661593785389303
+downloads_1yr: 0.0137094388006707
 reverse_dependencies: 0.246376140522644
 has_examples: 1
 dependencies: 0.5
-Published: 2026-09-16 08:40:02 UTC
+Published: 2026-12-16 18:00:08 UTC
 
 Package: LST
 Version: 2.0.0
@@ -340949,27 +340960,30 @@ has_examples: 1
 dependencies: 0.119202922022118
 
 Package: mhsmm
-Version: 0.4.21
-Depends: mvtnorm
+Version: 0.5.0
+Depends: R (>= 3.5.0), mvtnorm
+Suggests: tinytest
 License: GPL (>= 2)
-MD5sum: f31ad965a28d4a6fe83ecd659ee53cad
+MD5sum: a1986da37d25438970acecae986be0c5
 NeedsCompilation: yes
-Imports: methods
-DownloadURL: https://github.com/cran/mhsmm/archive/refs/tags/0.4.21.tar.gz
+Imports: graphics, Rcpp, stats, utils
+LinkingTo: Rcpp
+DownloadURL: https://github.com/cran/mhsmm/archive/refs/tags/0.5.0.tar.gz
 has_news: 0
 news_current: 0
-exported_namespace: 0.777299861174691
+exported_namespace: 0.539983261282338
 has_vignettes: 1
 export_help: 1
-has_website: 0
+has_website: 1
 has_maintainer: 1
-size_codebase: 0.145631067961165
+size_codebase: 0.160599571734475
 has_source_control: 0
 has_bug_reports_url: 0
-downloads_1yr: 0.0548799697561591
+downloads_1yr: 0.0433795487302457
 reverse_dependencies: 0.398689815024215
 has_examples: 1
-dependencies: 0.731058578630005
+dependencies: 0.268941421369995
+Published: 2026-12-16 22:30:02 UTC
 
 Package: mhtboot
 Version: 1.3.3
@@ -357917,29 +357931,29 @@ has_examples: 1
 dependencies: 0.377540668798145
 
 Package: mospiR
-Version: 0.1.0
+Version: 0.2.0
 Depends: R (>= 4.1.0)
-Suggests: testthat (>= 3.0.0), knitr, rmarkdown
+Suggests: archive, arrow, DBI, duckdb, knitr, nanoparquet, readxl, rmarkdown, testthat (>= 3.2.0), withr, xml2
 License: MIT + file LICENSE
-MD5sum: 67912c34e98a51e7e1961c6108506e36
+MD5sum: a49bb58501b07b15c1a7ba26addf7cb8
 NeedsCompilation: no
-Imports: httr2 (>= 1.0.0)
-DownloadURL: https://github.com/cran/mospiR/archive/refs/tags/0.1.0.tar.gz
+Imports: cli (>= 3.1.0), httr2 (>= 1.0.4), jsonlite, tools, utils
+DownloadURL: https://github.com/cran/mospiR/archive/refs/tags/0.2.0.tar.gz
 has_news: 1
 news_current: 1
-exported_namespace: 0.679178699175393
+exported_namespace: 0.459038615443055
 has_vignettes: 1
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.414364640883978
+size_codebase: 0.0236817177139248
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0
+downloads_1yr: 0.00531163586448369
 reverse_dependencies: 0.246376140522644
 has_examples: 1
-dependencies: 0.817574476193644
-Published: 2026-10-27 17:10:02 UTC
+dependencies: 0.377540668798145
+Published: 2026-12-16 16:00:02 UTC
 
 Package: mosqcontrol
 Version: 0.1.0
@@ -372416,27 +372430,27 @@ dependencies: 0.00150118225673701
 bugs_status: 0.6
 
 Package: nanoarrow
-Version: 0.9.0
+Version: 0.10.0
 Suggests: arrow (>= 9.0.0), bit64, blob, dplyr, hms, jsonlite, reticulate, rlang, testthat (>= 3.0.0), tibble, vctrs, withr
 License: Apache License (>= 2)
-MD5sum: 46568a875b4c8092a7169e87a0fff704
+MD5sum: 1bff43b2f978c18ca4c992c40c724c90
 NeedsCompilation: yes
-DownloadURL: https://github.com/cran/nanoarrow/archive/refs/tags/0.9.0.tar.gz
+DownloadURL: https://github.com/cran/nanoarrow/archive/refs/tags/0.10.0.tar.gz
 has_news: 1
 news_current: 1
-exported_namespace: 0.238501484139579
+exported_namespace: 0.236161600595949
 has_vignettes: 0
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.0494886176179479
+size_codebase: 0.04787743376955
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.709772539064616
-reverse_dependencies: 0.791081331621261
+downloads_1yr: 0.687427717659709
+reverse_dependencies: 0.867836783398338
 has_examples: 1
 dependencies: 0.880797077977882
-Published: 2026-08-04 23:50:08 UTC
+Published: 2026-12-16 22:20:02 UTC
 
 Package: nanonext
 Version: 1.10.4
@@ -374943,14 +374957,14 @@ dependencies: 0.817574476193644
 bugs_status: 0.222222222222222
 
 Package: NeEDS4BigData
-Version: 1.0.1
+Version: 1.0.2
 Depends: R (>= 4.1.0)
 Suggests: doParallel, ggpubr, kableExtra, knitr, parallel, rmarkdown, spelling, testthat, vctrs, pillar
 License: MIT + file LICENSE
-MD5sum: eed4c32584642627c1603c0afd7a59bd
+MD5sum: ba47b05dc94c4a20023f3c35d5f9f4e3
 NeedsCompilation: no
 Imports: dplyr, foreach, gam, ggh4x, ggplot2, ggridges, matrixStats, mvnfast, psych, Rdpack, Rfast, rlang, stats, tidyr
-DownloadURL: https://github.com/cran/NeEDS4BigData/archive/refs/tags/1.0.1.tar.gz
+DownloadURL: https://github.com/cran/NeEDS4BigData/archive/refs/tags/1.0.2.tar.gz
 has_news: 0
 news_current: 0
 exported_namespace: 0.569976227910009
@@ -374961,11 +374975,11 @@ has_maintainer: 1
 size_codebase: 0.0493258796448537
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.00405680859963753
+downloads_1yr: 0.0192168119315544
 reverse_dependencies: 0.246376140522644
 has_examples: 1
 dependencies: 0.00669285092428473
-bugs_status: NaN
+Published: 2026-12-17 08:00:48 UTC
 
 Package: NegativeControlOutcomeAdjustment
 Version: 0.0.6
@@ -430222,14 +430236,14 @@ dependencies: 0.119202922022118
 Published: 2026-11-04 23:30:02 UTC
 
 Package: poems
-Version: 1.4.0
+Version: 1.4.1
 Depends: R (>= 4.1.0)
 Suggests: knitr, rmarkdown, sf, scales, stringi, testthat
 License: GPL-3
-MD5sum: b0ac2a1ee7a45e45d720e1970cc86475
+MD5sum: d894bf41643f60270bc163f568da3db2
 NeedsCompilation: no
 Imports: abc (>= 2.1), doParallel (>= 1.0.16), foreach (>= 1.5.1), fossil (>= 0.4.0), lhs (>= 1.1.1), metRology (>= 0.9.28.1), R6 (>= 2.5.0), raster (>= 3.6), trend (>= 1.1.4), truncnorm (>= 1.0), gdistance, qs2
-DownloadURL: https://github.com/cran/poems/archive/refs/tags/1.4.0.tar.gz
+DownloadURL: https://github.com/cran/poems/archive/refs/tags/1.4.1.tar.gz
 has_news: 1
 news_current: 1
 exported_namespace: 0.481789145013842
@@ -430237,14 +430251,14 @@ has_vignettes: 1
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.01188683730882
+size_codebase: 0.0115803288813402
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.0338973226074467
+downloads_1yr: 0.0247708211429686
 reverse_dependencies: 0.398689815024215
 has_examples: 1
 dependencies: 0.0179862099620915
-bugs_status: 1
+Published: 2026-12-16 19:40:02 UTC
 
 Package: POET
 Version: 2.0
@@ -433964,28 +433978,29 @@ has_examples: 1
 dependencies: 0.817574476193644
 
 Package: PortfolioTesteR
-Version: 0.1.4
+Version: 0.2.0
 Depends: R (>= 3.5.0)
-Suggests: knitr, rmarkdown, testthat (>= 3.0.0), quantmod, RSQLite, rvest, glmnet, ranger, xgboost, keras, tensorflow
-License: MIT + file LICENSE
-MD5sum: 6c896a25a1e4b793a228d746f047aca7
+Suggests: knitr, rmarkdown, testthat (>= 3.1.7), quantmod, RSQLite, rvest, glmnet, ranger, xgboost, keras, tensorflow, quadprog, rmgarch, rugarch, xts
+License: AGPL-3
+MD5sum: 0a2dcaee91880ac927d2b054e59f8bba
 NeedsCompilation: no
-Imports: data.table, graphics, stats, TTR, utils, zoo
-DownloadURL: https://github.com/cran/PortfolioTesteR/archive/refs/tags/0.1.4.tar.gz
+Imports: data.table, methods, parallel, graphics, stats, TTR, utils, zoo
+DownloadURL: https://github.com/cran/PortfolioTesteR/archive/refs/tags/0.2.0.tar.gz
 has_news: 1
 news_current: 1
-exported_namespace: 0.200381219781458
+exported_namespace: 0.180740252467659
 has_vignettes: 1
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.0203748981255094
+size_codebase: 0.0179297155151805
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.00950871632329631
+downloads_1yr: 0.0189153127697983
 reverse_dependencies: 0.246376140522644
 has_examples: 1
-dependencies: 0.268941421369995
+dependencies: 0.119202922022118
+Published: 2026-12-16 18:00:48 UTC
 
 Package: PortinariColors
 Version: 0.4.0
@@ -435175,29 +435190,29 @@ has_examples: 1
 dependencies: 0.5
 
 Package: power4mome
-Version: 0.2.1
+Version: 0.3.0
 Depends: R (>= 4.4.0)
 Suggests: knitr, rmarkdown, testthat (>= 3.0.0)
 License: GPL (>= 3)
-MD5sum: 2b47845b53c8e643c8a1e168dd5adc41
+MD5sum: a6d376a30b3634e86251e2377822256e
 NeedsCompilation: no
-Imports: lavaan, stats, manymome (>= 0.3.1.4), pbapply, parallel, pgnorm, lmhelprs (>= 0.4.2), psych, yaml, graphics, methods, cli, mice
-DownloadURL: https://github.com/cran/power4mome/archive/refs/tags/0.2.1.tar.gz
+Imports: lavaan, stats, manymome (>= 0.3.8), pbapply, parallel, pgnorm, lmhelprs (>= 0.4.5), psych, yaml, graphics, methods, cli, mice, covsim
+DownloadURL: https://github.com/cran/power4mome/archive/refs/tags/0.3.0.tar.gz
 has_news: 1
 news_current: 1
-exported_namespace: 0.373374542849293
+exported_namespace: 0.349593001523139
 has_vignettes: 1
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.00952260030472321
+size_codebase: 0.00859008131943649
 has_source_control: 0
 has_bug_reports_url: 1
-downloads_1yr: 0.0392498462799754
+downloads_1yr: 0.204108920347221
 reverse_dependencies: 0.246376140522644
 has_examples: 1
-dependencies: 0.0109869426305932
-bugs_status: 1
+dependencies: 0.00669285092428473
+Published: 2026-12-16 12:10:02 UTC
 
 Package: poweRbal
 Version: 0.1.1
@@ -440610,30 +440625,30 @@ has_examples: 1
 dependencies: 0.0293122307513564
 
 Package: prioritizr
-Version: 9.0.1
+Version: 9.0.2
 Depends: R (>= 4.1.0)
-Suggests: testthat (>= 3.1.0), knitr (>= 1.36), gurobi (>= 8.0-1), rcbc (>= 0.1.0.9001), cplexAPI (>= 1.4.0), lpsymphony (>= 1.17.0), slam (>= 0.1-48), Rsymphony (>= 0.1-31), highs (>= 0.1-10), rmarkdown (>= 2.11), prioritizrdata (>= 0.2.4), fields (>= 14.0), vroom (>= 1.6.5), igraph (>= 2.0.3), ape (>= 5.6-1)
+Suggests: testthat (>= 3.1.0), knitr (>= 1.36), rmarkdown (>= 2.11), slam (>= 0.1-48), gurobi (>= 8.0-1), rcbc (>= 0.1.0.9001), cplexAPI (>= 1.4.0), lpsymphony (>= 1.17.0), Rsymphony (>= 0.1-31), highs (>= 0.1-10), scip (>= 1.10.1-1), prioritizrdata (>= 0.2.4), fields (>= 14.0), vroom (>= 1.6.5), igraph (>= 2.0.3), ape (>= 5.6-1)
 License: GPL-3
-MD5sum: 062df89aca620b6c77293e6c65aef6fb
+MD5sum: 1ad01ec64bc46760ba18acec5817f87e
 NeedsCompilation: yes
 Imports: utils, methods, parallel, R6 (>= 2.5.1), rlang (>= 1.1.0), cli (>= 3.6.0), sf (>= 1.0-12), units (>= 0.8.7), terra (>= 1.8-54), Matrix (>= 1.3-0), assertthat (>= 0.2.0), magrittr (>= 2.0.1), exactextractr (>= 0.8.1), tibble (>= 2.0.0), withr (>= 2.3.0)
 LinkingTo: Rcpp (>= 1.0.7), RcppArmadillo (>= 0.10.7.3.0), BH (>= 1.75.0-0)
-DownloadURL: https://github.com/cran/prioritizr/archive/refs/tags/9.0.1.tar.gz
+DownloadURL: https://github.com/cran/prioritizr/archive/refs/tags/9.0.2.tar.gz
 has_news: 1
 news_current: 1
-exported_namespace: 0.106911490440534
+exported_namespace: 0.10429687474532
 has_vignettes: 1
-export_help: 0.967032967032967
+export_help: 0.967567567567568
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.00811688311688312
+size_codebase: 0.00784682988072819
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.106014732877202
-reverse_dependencies: 0.5
-has_examples: 0.904458598726115
+downloads_1yr: 0.0949680222034511
+reverse_dependencies: 0.526652434048312
+has_examples: 0.90625
 dependencies: 0.000911051194400603
-Published: 2026-09-24 10:50:02 UTC
+Published: 2026-12-16 18:50:51 UTC
 
 Package: prioritizrdata
 Version: 0.3.3
@@ -468185,14 +468200,14 @@ dependencies: 0.622459331201855
 Published: 2026-06-15 12:40:02 UTC
 
 Package: rcatfish
-Version: 1.0.5
+Version: 1.0.6
 Depends: R (>= 4.4.0)
-Suggests: knitr, rmarkdown, testthat
+Suggests: knitr, lubridate, rmarkdown, testthat, withr
 License: GPL (>= 2)
-MD5sum: e3e276ca8d87ef3643951deca29b455e
+MD5sum: 1b5eba3fcec7d840e7a1269832543426
 NeedsCompilation: no
-Imports: curl (>= 5.2.1), httr (>= 1.4.7), jsonlite (>= 1.8.9), lubridate (>= 1.9.3), magrittr (>= 2.0.3), qdapRegex (>= 0.7.2), RCurl (>= 1.95-4.11), rfishbase (>= 5.0.0), rvest (>= 0.3.2), stringr (>= 1.3.1), tidyr (>= 0.8.1), xml2 (>= 1.2.0)
-DownloadURL: https://github.com/cran/rcatfish/archive/refs/tags/1.0.5.tar.gz
+Imports: curl (>= 5.2.1), httr (>= 1.4.7), jsonlite (>= 1.8.9), magrittr (>= 2.0.3), qdapRegex (>= 0.7.2), RCurl (>= 1.95-4.11), rfishbase (>= 5.0.0), rvest (>= 0.3.2), stringr (>= 1.3.1), tidyr (>= 0.8.1), xml2 (>= 1.2.0)
+DownloadURL: https://github.com/cran/rcatfish/archive/refs/tags/1.0.6.tar.gz
 has_news: 1
 news_current: 1
 exported_namespace: 0.622459331201855
@@ -468200,14 +468215,14 @@ has_vignettes: 1
 export_help: 1
 has_website: 0
 has_maintainer: 1
-size_codebase: 0.104895104895105
+size_codebase: 0.099403578528827
 has_source_control: 0
 has_bug_reports_url: 0
-downloads_1yr: 0.0102603015406948
+downloads_1yr: 0.019255287848573
 reverse_dependencies: 0.246376140522644
 has_examples: 1
-dependencies: 0.0179862099620915
-Published: 2026-08-20 10:30:02 UTC
+dependencies: 0.0293122307513564
+Published: 2026-12-16 19:50:15 UTC
 
 Package: RCaucTile
 Version: 1.0.4
@@ -468561,29 +468576,29 @@ has_examples: 1
 dependencies: 0.731058578630005
 
 Package: rcdf
-Version: 0.2.1
+Version: 0.3.0
 Depends: R (>= 4.1.0)
-Suggests: arrow, dbplyr (>= 2.4.0), openxlsx, RSQLite (>= 2.2.0), lifecycle, testthat, cli, devtools, knitr, rmarkdown, rlang (>= 1.0.2), tibble, withr, gt (>= 0.10.0)
+Suggests: arrow, dbplyr (>= 2.4.0), openxlsx, RSQLite (>= 2.2.0), testthat, cli, devtools, knitr, rmarkdown, rlang (>= 1.0.2), tibble, withr, gt (>= 0.10.0)
 License: MIT + file LICENSE
-MD5sum: bb38c93d76f9c312e5a031bb0dda7538
+MD5sum: c4e0298502b9a02ca3cf0288e5a0a920
 NeedsCompilation: no
-Imports: duckdb, haven, zip, utils (>= 4.0.0), openssl (>= 2.1.1), dplyr (>= 1.1.0), jsonlite (>= 1.8.0), DBI (>= 1.1.0), tools, stats
-DownloadURL: https://github.com/cran/rcdf/archive/refs/tags/0.2.1.tar.gz
+Imports: duckdb, haven, zip, utils (>= 4.0.0), openssl (>= 3.0.0), lifecycle, dplyr (>= 1.1.0), jsonlite (>= 1.8.0), DBI (>= 1.1.0), tools, stats
+DownloadURL: https://github.com/cran/rcdf/archive/refs/tags/0.3.0.tar.gz
 has_news: 1
-news_current: 0
-exported_namespace: 0.481789145013842
+news_current: 1
+exported_namespace: 0.475945782565656
 has_vignettes: 1
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.126689189189189
+size_codebase: 0.118953211736717
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.117434204719962
+downloads_1yr: 0.113003370587192
 reverse_dependencies: 0.246376140522644
 has_examples: 1
-dependencies: 0.0474258731775666
-Published: 2026-11-19 17:50:02 UTC
+dependencies: 0.0293122307513564
+Published: 2026-12-17 08:10:49 UTC
 
 Package: rcdk
 Version: 3.8.2
@@ -482544,14 +482559,14 @@ has_examples: 1
 dependencies: 0.880797077977882
 
 Package: rentrez
-Version: 1.2.4
+Version: 1.3.0
 Depends: R (>= 2.6.0)
-Suggests: testthat, knitr, rmarkdown
+Suggests: testthat (>= 3.2.3), knitr, rmarkdown
 License: MIT + file LICENSE
-MD5sum: bc049799e1d56f72fb4f30bd395e5602
+MD5sum: 3febaad9dfc5585032a89ce13a0ee9d6
 NeedsCompilation: no
 Imports: XML, httr (>= 0.5), jsonlite (>= 0.9)
-DownloadURL: https://github.com/cran/rentrez/archive/refs/tags/1.2.4.tar.gz
+DownloadURL: https://github.com/cran/rentrez/archive/refs/tags/1.3.0.tar.gz
 has_news: 1
 news_current: 1
 exported_namespace: 0.562176500885798
@@ -482559,14 +482574,14 @@ has_vignettes: 1
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.199733688415446
+size_codebase: 0.167973124300112
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.733304885854491
-reverse_dependencies: 0.834874937766784
+downloads_1yr: 0.780282878470066
+reverse_dependencies: 0.841021492133708
 has_examples: 1
 dependencies: 0.622459331201855
-bugs_status: 0.266666666666667
+Published: 2026-12-16 13:40:02 UTC
 
 Package: renv
 Version: 1.3.1
@@ -483427,14 +483442,14 @@ reverse_dependencies: 0.246376140522644
 dependencies: 0.817574476193644
 
 Package: reportRmd
-Version: 0.1.4
+Version: 0.1.4.1
 Depends: R (>= 4.2)
 Suggests: geepack, lme4, lmerTest, MASS, mice, nlme, tidycmprsk, rmarkdown, testthat (>= 3.0.0)
 License: MIT + file LICENSE
-MD5sum: e61c19f89de7b0960e1e4e8e143453a0
+MD5sum: bb7f91bd6efa6a5e7d5eef6e1113bc06
 NeedsCompilation: no
 Imports: aod, boot, cmprsk, cowplot, dplyr, ggplot2 (>= 3.4.0), ggpubr, kableExtra, knitr, lifecycle, pander, rlang, rstudioapi, scales, stats, survival, tidyr, tidyselect
-DownloadURL: https://github.com/cran/reportRmd/archive/refs/tags/0.1.4.tar.gz
+DownloadURL: https://github.com/cran/reportRmd/archive/refs/tags/0.1.4.1.tar.gz
 has_news: 1
 news_current: 1
 exported_namespace: 0.413193029045602
@@ -483442,14 +483457,14 @@ has_vignettes: 1
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.0120057627661277
+size_codebase: 0.0114468864468864
 has_source_control: 0
 has_bug_reports_url: 0
-downloads_1yr: 0.02983578353696
+downloads_1yr: 0.0339968701498592
 reverse_dependencies: 0.350228721939924
 has_examples: 1
 dependencies: 0.000911051194400603
-Published: 2026-10-30 20:00:02 UTC
+Published: 2026-12-16 21:00:02 UTC
 
 Package: reportROC
 Version: 3.6
@@ -486312,29 +486327,29 @@ has_examples: 1
 dependencies: 0.0179862099620915
 
 Package: RevGadgets
-Version: 1.2.1
+Version: 1.3.0
 Depends: R (>= 4.2.0)
 Suggests: testthat, knitr, rmarkdown, phangorn
 License: GPL-3
-MD5sum: 70cedf691d84e7b158331e326242b136
+MD5sum: 3870b0fcfd9e4ed75a9c5101949a6c26
 NeedsCompilation: no
-Imports: ape (>= 5.4), phytools (>= 0.7-70), dplyr (>= 1.0.0), ggtree (>= 3.6.1), tidytree (>= 0.3.4), treeio (>= 1.12.0), ggplot2 (>= 3.4.0), reshape (>= 0.8.8), methods (>= 4.1.0), tidyr (>= 1.1.0), tibble (>= 3.0.1), gginnards (>= 0.0.3), ggplotify (>= 0.0.5), ggpp, ggimage, png (>= 0.1-7), stats (>= 4.0.1), utils (>= 4.0.1), grDevices (>= 4.0.1), deeptime (>= 0.1.0), scales (>= 1.1.1)
-DownloadURL: https://github.com/cran/RevGadgets/archive/refs/tags/1.2.1.tar.gz
+Imports: ape (>= 5.4), phytools (>= 0.7-70), dplyr (>= 1.0.0), ggtree (>= 3.6.1), tidytree (>= 0.3.4), treeio (>= 1.12.0), ggplot2 (>= 3.4.0), reshape (>= 0.8.8), methods (>= 4.1.0), tidyr (>= 1.1.0), tibble (>= 3.0.1), gginnards (>= 0.0.3), ggplotify (>= 0.0.5), ggpp, png (>= 0.1-7), stats (>= 4.0.1), utils (>= 4.0.1), grDevices (>= 4.0.1), deeptime (>= 0.1.0), scales (>= 1.1.1), jsonlite, purrr, rlang, coda (>= 0.19.4.1)
+DownloadURL: https://github.com/cran/RevGadgets/archive/refs/tags/1.3.0.tar.gz
 has_news: 1
 news_current: 1
-exported_namespace: 0.437823499114202
+exported_namespace: 0.413193029045602
 has_vignettes: 0
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.0241312741312741
+size_codebase: 0.0220978196817914
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.0221642764015646
+downloads_1yr: 0.0269533910674321
 reverse_dependencies: 0.350228721939924
 has_examples: 1
-dependencies: 0.000203426978055199
-bugs_status: 0.8
+dependencies: 4.53978687023904e-05
+Published: 2026-12-16 19:30:02 UTC
 
 Package: ReviewR
 Version: 2.3.10
@@ -489339,28 +489354,28 @@ has_examples: 0.833333333333333
 dependencies: 0.817574476193644
 
 Package: rgrind
-Version: 0.1.0
+Version: 0.2.0
 Suggests: knitr, rmarkdown, testthat (>= 3.0.0), tibble
 License: MIT + file LICENSE
-MD5sum: 45acc32508a9d5543687e9a057dc19cf
+MD5sum: adb5dfdaba6c11b8888ae10157db8ce9
 NeedsCompilation: no
 Imports: cli
-DownloadURL: https://github.com/cran/rgrind/archive/refs/tags/0.1.0.tar.gz
-has_news: 0
-news_current: 0
+DownloadURL: https://github.com/cran/rgrind/archive/refs/tags/0.2.0.tar.gz
+has_news: 1
+news_current: 1
 exported_namespace: 0.643035173277501
 has_vignettes: 1
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.159404888416578
-has_source_control: 0
-has_bug_reports_url: 0
-downloads_1yr: 0
+size_codebase: 0.132860938883968
+has_source_control: 1
+has_bug_reports_url: 1
+downloads_1yr: 0.00655014603712856
 reverse_dependencies: 0.246376140522644
 has_examples: 1
 dependencies: 0.817574476193644
-Published: 2026-10-06 07:40:09 UTC
+Published: 2026-12-16 15:50:02 UTC
 
 Package: rGroovy
 Version: 1.3
@@ -492108,14 +492123,14 @@ has_examples: 1
 dependencies: 0.880797077977882
 
 Package: risk.assessr
-Version: 4.1.3
+Version: 4.1.4
 Depends: R (>= 4.1.0)
 Suggests: devtools, forcats, here, htmltools, htmlwidgets, kableExtra (>= 1.4.0), knitr, magrittr, openxlsx, pkgload, R6, S7, readr, roxygen2, testthat (>= 3.0.0), tibble, tidyselect, withr, mockery, ggplot2, DT
 License: GPL (>= 2)
-MD5sum: 92ab91d6eb3af76e6a1fc34838bd53ef
+MD5sum: 60fc20e0192cc6756966b0032f0c3896
 NeedsCompilation: no
-Imports: remotes, test.assessr (>= 2.1.0), checkmate, desc, dplyr, fs, methods, purrr, rmarkdown, rcmdcheck, rlang, xml2, stringr (>= 1.5.0), tidyr, tools, utils, curl, jsonlite, memoise, BiocManager, glue
-DownloadURL: https://github.com/cran/risk.assessr/archive/refs/tags/4.1.3.tar.gz
+Imports: remotes, test.assessr (>= 2.1.4), checkmate, desc, dplyr, fs, methods, purrr, rmarkdown, rcmdcheck, rlang, xml2, stringr (>= 1.5.0), tidyr, tools, utils, curl, jsonlite, memoise, BiocManager, glue
+DownloadURL: https://github.com/cran/risk.assessr/archive/refs/tags/4.1.4.tar.gz
 has_news: 1
 news_current: 1
 exported_namespace: 0.349593001523139
@@ -492123,14 +492138,14 @@ has_vignettes: 1
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.0267570460221192
+size_codebase: 0.0258131130614352
 has_source_control: 0
 has_bug_reports_url: 1
-downloads_1yr: 0.0347614573815008
-reverse_dependencies: 0.246376140522644
+downloads_1yr: 0.0377274972575233
+reverse_dependencies: 0.350228721939924
 has_examples: 1
 dependencies: 0.000203426978055199
-Published: 2026-09-22 12:20:02 UTC
+Published: 2026-12-16 14:40:02 UTC
 
 Package: riskclustr
 Version: 0.4.1
@@ -493362,14 +493377,13 @@ dependencies: 0.000335350130466372
 Published: 2026-09-30 15:10:02 UTC
 
 Package: rjd3providers
-Version: 3.9.0
+Version: 3.10.0
 Depends: R (>= 4.1.0)
-Suggests: spelling
 License: EUPL
-MD5sum: 2425babf7564d1fed99bfa9b049f4cab
+MD5sum: 7a41d4ed0b327a26538e91ad51a8fdfd
 NeedsCompilation: no
-Imports: rJava (>= 1.0-6), rjd3jars (>= 0.0.6), rjd3toolkit (>= 3.9.0)
-DownloadURL: https://github.com/cran/rjd3providers/archive/refs/tags/3.9.0.tar.gz
+Imports: rJava (>= 1.0-6), rjd3jars (>= 0.0.7), rjd3toolkit (>= 3.10.0)
+DownloadURL: https://github.com/cran/rjd3providers/archive/refs/tags/3.10.0.tar.gz
 has_news: 1
 news_current: 1
 exported_namespace: 0.464574185158363
@@ -493380,11 +493394,11 @@ has_maintainer: 1
 size_codebase: 0.142450142450142
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.0238124678671603
+downloads_1yr: 0.0321956255242274
 reverse_dependencies: 0.398689815024215
 has_examples: 1
 dependencies: 0.622459331201855
-Published: 2026-09-23 14:10:02 UTC
+Published: 2026-12-16 19:00:16 UTC
 
 Package: rjd3qr
 Version: 0.4.2
@@ -493439,29 +493453,29 @@ Published: 2026-12-14 20:50:02 UTC
 bugs_status: 0.566666666666667
 
 Package: rjd3tramoseats
-Version: 3.9.0
+Version: 3.10.0
 Depends: R (>= 4.1.0)
 Suggests: spelling
 License: EUPL
-MD5sum: 68d0a1f791ee60d1520b4621e72c396a
+MD5sum: 1df3a1680485c20c1099fb74966fc3ed
 NeedsCompilation: no
-Imports: rJava (>= 1.0-6), rjd3jars (>= 0.0.6), rjd3toolkit (>= 3.9.0), RProtoBuf (>= 0.4.25), stats, utils
-DownloadURL: https://github.com/cran/rjd3tramoseats/archive/refs/tags/3.9.0.tar.gz
+Imports: rJava (>= 1.0-6), rjd3jars (>= 0.0.7), rjd3toolkit (>= 3.10.0), RProtoBuf (>= 0.4.25), stats, utils
+DownloadURL: https://github.com/cran/rjd3tramoseats/archive/refs/tags/3.10.0.tar.gz
 has_news: 1
 news_current: 1
-exported_namespace: 0.475945782565656
+exported_namespace: 0.464574185158363
 has_vignettes: 0
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.077720207253886
+size_codebase: 0.0794491525423729
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.0319832726709518
-reverse_dependencies: 0.350228721939924
+downloads_1yr: 0.0424941113387848
+reverse_dependencies: 0.398689815024215
 has_examples: 1
 dependencies: 0.268941421369995
-Published: 2026-09-22 10:00:02 UTC
+Published: 2026-12-16 12:50:02 UTC
 
 Package: rjd3workspace
 Version: 3.9.0
@@ -493489,28 +493503,28 @@ dependencies: 0.0758581800212434
 Published: 2026-09-29 12:40:02 UTC
 
 Package: rjd3x13
-Version: 3.9.0
+Version: 3.10.0
 Depends: R (>= 4.1.0)
 License: EUPL
-MD5sum: 57795b9849b9e515d42b5dcd5e36c9bb
+MD5sum: 2b258d6289cc4d32332b2eb15886e013
 NeedsCompilation: no
-Imports: rJava (>= 1.0-6), rjd3jars (>= 0.0.6), rjd3toolkit (>= 3.9.0), RProtoBuf (>= 0.4.25)
-DownloadURL: https://github.com/cran/rjd3x13/archive/refs/tags/3.9.0.tar.gz
+Imports: rJava (>= 1.0-6), rjd3jars (>= 0.0.7), rjd3toolkit (>= 3.10.0), RProtoBuf (>= 0.4.25), stats, utils
+DownloadURL: https://github.com/cran/rjd3x13/archive/refs/tags/3.10.0.tar.gz
 has_news: 1
 news_current: 1
-exported_namespace: 0.459038615443055
+exported_namespace: 0.44825147377711
 has_vignettes: 0
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.0705218617771509
+size_codebase: 0.0701590271281572
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.03066334938124
-reverse_dependencies: 0.398689815024215
+downloads_1yr: 0.040135148971025
+reverse_dependencies: 0.470525714569983
 has_examples: 1
-dependencies: 0.5
-Published: 2026-09-22 12:30:02 UTC
+dependencies: 0.268941421369995
+Published: 2026-12-16 19:00:10 UTC
 
 Package: rjd3xjars
 Version: 0.1.2
@@ -501644,14 +501658,14 @@ has_examples: 1
 dependencies: 0.377540668798145
 
 Package: robview
-Version: 0.1.0
+Version: 0.1.1
 Depends: R (>= 4.1.0)
-Suggests: plotly (>= 4.10.0), officer (>= 0.6.0), flextable (>= 0.9.0), rmarkdown (>= 2.25), knitr (>= 1.45), testthat (>= 3.0.0), covr, withr, shiny (>= 1.8.0), bslib (>= 0.7.0), DT (>= 0.33), shinycssloaders (>= 1.0.0), readxl (>= 1.4.0), svglite, writexl, openxlsx
+Suggests: plotly (>= 4.10.0), officer (>= 0.6.0), flextable (>= 0.9.0), rmarkdown (>= 2.25), tinytex, knitr (>= 1.45), testthat (>= 3.0.0), covr, withr, shiny (>= 1.8.0), bslib (>= 0.7.0), DT (>= 0.33), shinycssloaders (>= 1.0.0), readxl (>= 1.4.0), svglite, writexl, openxlsx
 License: MIT + file LICENSE
-MD5sum: d25394560aa9600cfc34a764aa19e21a
+MD5sum: 47ce9ca53416aba8e228367602dc50eb
 NeedsCompilation: no
 Imports: ggplot2 (>= 3.4.0), dplyr (>= 1.1.0), tidyr (>= 1.3.0), patchwork (>= 1.2.0), cli (>= 3.6.0), stats, tools, utils
-DownloadURL: https://github.com/cran/robview/archive/refs/tags/0.1.0.tar.gz
+DownloadURL: https://github.com/cran/robview/archive/refs/tags/0.1.1.tar.gz
 has_news: 1
 news_current: 1
 exported_namespace: 0.594831368414695
@@ -501659,14 +501673,14 @@ has_vignettes: 1
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.106232294617564
+size_codebase: 0.103234686854783
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0.00056634573741543
+downloads_1yr: 0.00186983051749723
 reverse_dependencies: 0.246376140522644
 has_examples: 1
 dependencies: 0.119202922022118
-Published: 2026-12-07 18:50:10 UTC
+Published: 2026-12-17 06:00:02 UTC
 
 Package: robvis
 Version: 0.3.1
@@ -515170,29 +515184,29 @@ dependencies: 0.0293122307513564
 Published: 2026-09-30 20:00:02 UTC
 
 Package: rtprep
-Version: 0.1.0
+Version: 0.2.0
 Depends: R (>= 4.1.0)
-Suggests: testthat (>= 3.0.0), bmm, trimr, rtdists, SimDesign, dplyr, tibble, ggplot2, knitr, rmarkdown, spelling, withr
+Suggests: testthat (>= 3.0.0), bmm, broom, trimr, rtdists, SimDesign, data.table, dplyr (>= 1.1.0), tibble, ggplot2, generics, knitr, lme4, report, rmarkdown, spelling, withr
 License: GPL (>= 2)
-MD5sum: 7db839ea08172d9ee7b7239f8567431e
+MD5sum: 57b23b2007139af960bdfb104b578576
 NeedsCompilation: no
 Imports: graphics, stats, utils
-DownloadURL: https://github.com/cran/rtprep/archive/refs/tags/0.1.0.tar.gz
+DownloadURL: https://github.com/cran/rtprep/archive/refs/tags/0.2.0.tar.gz
 has_news: 1
 news_current: 1
-exported_namespace: 0.487742929733712
+exported_namespace: 0.417963554083659
 has_vignettes: 1
 export_help: 1
 has_website: 1
 has_maintainer: 1
-size_codebase: 0.038689708537529
+size_codebase: 0.0205479452054795
 has_source_control: 1
 has_bug_reports_url: 1
-downloads_1yr: 0
+downloads_1yr: 0.00587198282146795
 reverse_dependencies: 0.246376140522644
-has_examples: 0.95
+has_examples: 0.962962962962963
 dependencies: 0.622459331201855
-Published: 2026-10-05 16:30:02 UTC
+Published: 2026-12-16 20:30:02 UTC
 
 Package: Rtrack
 Version: 2.0.4
